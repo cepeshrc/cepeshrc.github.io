@@ -1,146 +1,272 @@
+<!--!
+ * --------------------------------------------------------------------------
+ * 🛡️ CLIMAGEX | PROPRIETARY MARKUP & TRADE DRESS PROTECTION
+ * --------------------------------------------------------------------------
+ *
+ * @project   CLimagex — Batch Picture Downloader & Studio Screen Suite
+ * @author    Vadym Trebushnyi (CepeshRC)
+ * @copyright © 2025 - Present Vadym Trebushnyi. All Rights Reserved Worldwide.
+ * @license   STRICTLY PROPRIETARY & CONFIDENTIAL / CLOSED SOURCE.
+ * --------------------------------------------------------------------------
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Climagex: Advanced Image Downloader - One Click Bulk Save Pictures</title>
-    <link href="assets/fontawesome/css/all.min.css" rel="stylesheet">
+    <title>Privacy Policy — Batch Picture Downloader: Save Web Galleries &amp; Screen Snapshots | CLimagex</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
-        
+        :root {
+            --bg-page: #f4f8fc;
+            --bg-card: #ffffff;
+            --ink-primary: #0f172a;
+            --ink-body: #334155;
+            --ink-muted: #64748b;
+            --accent: #0066ff;
+            --accent-soft: #e0f2fe;
+            --border-subtle: #e2e8f0;
+            --code-bg: #f1f5f9;
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+        }
+
         body {
+            background:
+                radial-gradient(circle at 12% 0%, rgba(0, 180, 216, 0.08), transparent 42%),
+                radial-gradient(circle at 88% 15%, rgba(0, 102, 255, 0.07), transparent 45%),
+                var(--bg-page);
+            color: var(--ink-body);
             font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f9fafb;
-            max-width: 800px;
+            line-height: 1.68;
+            margin: 0;
+            padding: 40px 20px 64px;
+        }
+
+        .policy-shell {
+            background: var(--bg-card);
+            border: 1px solid var(--border-subtle);
+            border-radius: 24px;
+            box-shadow: 0 18px 44px -12px rgba(15, 23, 42, 0.08), 0 2px 10px rgba(15, 23, 42, 0.03);
             margin: 0 auto;
-            padding: 20px 40px;
+            max-width: 860px;
+            padding: 44px 48px;
         }
-        h1, h2 {
-            color: #111827;
-            font-weight: 700;
-            padding-bottom: 8px;
-            margin-top: 30px;
-            margin-bottom: 16px;
-        }
-        h1 {
-            font-size: 1.8rem;
+
+        .policy-header {
+            border-bottom: 1px solid var(--border-subtle);
+            margin-bottom: 28px;
+            padding-bottom: 24px;
             text-align: center;
-            border-bottom: 1px solid #e5e7eb;
-            display: flex;
+        }
+
+        .shield-badge {
             align-items: center;
+            background: linear-gradient(135deg, #061433, #0066ff);
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0, 102, 255, 0.22);
+            color: #ffffff;
+            display: inline-flex;
+            height: 52px;
             justify-content: center;
-            gap: 12px;
+            margin-bottom: 14px;
+            width: 52px;
         }
-        h1 i.fa-shield-halved {
-            font-size: 0.8em;
-            color: #6b7280;
-            margin-bottom: 4px;
+
+        h1 {
+            color: var(--ink-primary);
+            font-size: 1.85rem;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+            line-height: 1.25;
+            margin: 0 0 8px;
         }
-        h2 {
-            font-size: 1.2rem;
-            border-bottom: none;
-        }
-        p, li {
-            font-size: 0.95rem;
-            color: #4b5563;
-        }
+
         .meta-info {
-            text-align: center;
-            color: #6b7280;
-            margin-bottom: 30px;
-            font-size: 0.9rem;
+            color: var(--ink-muted);
+            font-size: 0.92rem;
+            margin: 0;
         }
-        ul {
-            padding-left: 25px;
-            list-style: disc;
+
+        .compliance-banner {
+            background: linear-gradient(135deg, #f0f9ff, #eff6ff);
+            border: 1px solid #bae6fd;
+            border-radius: 14px;
+            color: #0c4a6e;
+            font-size: 0.93rem;
+            margin-bottom: 28px;
+            padding: 15px 18px;
         }
+
+        h2 {
+            color: var(--ink-primary);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 30px 0 12px;
+        }
+
+        p,
         li {
-            margin-bottom: 10px;
+            color: var(--ink-body);
+            font-size: 0.96rem;
         }
+
+        p {
+            margin: 0 0 14px;
+        }
+
+        ul {
+            margin: 0 0 16px;
+            padding-left: 22px;
+        }
+
+        li {
+            margin-bottom: 9px;
+        }
+
         code {
-            background-color: #f3f4f6;
-            padding: 3px 6px;
+            background-color: var(--code-bg);
+            border: 1px solid var(--border-subtle);
             border-radius: 6px;
-            font-family: 'Courier New', Courier, monospace;
-            font-size: 0.9em;
-            border: 1px solid #e5e7eb;
-        }
-        strong {
-            color: #111827;
+            color: #0f172a;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+            font-size: 0.86em;
             font-weight: 600;
+            padding: 2px 6px;
         }
+
+        strong {
+            color: var(--ink-primary);
+            font-weight: 700;
+        }
+
         a {
-            color: #3b82f6;
+            color: var(--accent);
+            font-weight: 600;
             text-decoration: none;
         }
+
         a:hover {
             text-decoration: underline;
+        }
+
+        .policy-footer {
+            border-top: 1px solid var(--border-subtle);
+            color: var(--ink-muted);
+            font-size: 0.86rem;
+            margin-top: 36px;
+            padding-top: 20px;
+            text-align: center;
+        }
+
+        @media (max-width: 640px) {
+            body {
+                padding: 16px 12px 40px;
+            }
+            .policy-shell {
+                border-radius: 18px;
+                padding: 28px 22px;
+            }
+            h1 {
+                font-size: 1.45rem;
+            }
         }
     </style>
 </head>
 <body>
 
-    <h1><i class="fa-solid fa-shield-halved"></i> Privacy Policy for Climagex</h1>
-    <p class="meta-info">
-        <strong>Last Updated:</strong> September 10, 2025
-    </p>
+    <main class="policy-shell">
+        <header class="policy-header">
+            <div class="shield-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <path d="m9 12 2 2 4-4"></path>
+                </svg>
+            </div>
+            <h1>Privacy Policy for CLimagex</h1>
+            <p class="meta-info">
+                <strong>Product:</strong> Batch Picture Downloader: Save Web Galleries &amp; Screen Snapshots | CLimagex (v3.0)<br>
+                <strong>Effective &amp; Last Updated:</strong> November 29, 2026
+            </p>
+        </header>
 
-    <h2>1. Our Commitment to Your Privacy</h2>
-    <p>This Privacy Policy describes how the "Climagex: Advanced Image Downloader - One Click Bulk Save Pictures" browser extension ("we," "our," or "the extension") handles your information. Your privacy is our top priority. The extension is designed with a "privacy-first" approach, meaning its core functions operate without collecting or transmitting your personal data to our servers.</p>
+        <div class="compliance-banner">
+            <strong>Local-First Privacy Guarantee:</strong> CLimagex executes DOM media detection, image format conversion, EXIF stripping, 720p–4K screenshot stitching, PDF compilation, and ZIP archiving directly inside your browser. We do <strong>not</strong> operate tracking servers, collect your browsing history, or sell user data.
+        </div>
 
-    <h2>2. Information We Do NOT Collect</h2>
-    <p>The Climagex extension is built to be secure and private. We do <strong>NOT</strong> collect, view, store, or transmit any of your personal information, browsing history, website content (except for image URLs as described below), or any data you enter into forms on any webpage.</p>
-    
-    <h2>3. Image and URL Processing</h2>
-    <p>To provide its core functionality, the extension must interact with the content of the web pages you visit. This is necessary for its key features:</p>
-    <ul>
-        <li><strong>Image Detection:</strong> To make images downloadable, the extension's content script scans the page to find image elements (<code>&lt;img&gt;</code> tags).</li>
-        <li><strong>URL Retrieval:</strong> For an image to be downloaded, the extension must read its source URL (the <code>src</code> attribute).</li>
-    </ul>
-    <p>This entire process occurs <strong>locally within your browser</strong> on your computer. <strong>At no point are the URLs of the images you view or download ever sent to our servers or any third party.</strong> They are used exclusively to initiate the download process via the browser's API.</p>
+        <h2>1. Scope &amp; Commitment to Privacy</h2>
+        <p>This Privacy Policy explains how the <strong>CLimagex</strong> browser extension ("CLimagex," "we," "our," or "the extension"), developed by Vadym Trebushnyi, handles information. CLimagex is engineered with a strict local-first architecture so that your saved pictures, screenshots, PDFs, and browsing sessions remain private on your own device.</p>
 
-    <h2>4. Local Data Storage Only</h2>
-    <p>To provide a personalized experience, the extension stores all your settings <strong>locally on your device</strong> using your browser's built-in, secure storage API (<code>chrome.storage.sync</code>). This data is under your control and never leaves your computer. This locally stored data includes:</p>
-    <ul>
-        <li>Your chosen interaction method ("Cursor Mode" or "Hover Button").</li>
-        <li>Your custom download subfolder path.</li>
-        <li>Your preferences for file naming (e.g., sequential naming, custom templates).</li>
-        <li>Your image size filters (minimum width and height).</li>
-        <li>The enabled/disabled status of the extension.</li>
-        <li>Your chosen theme (light/dark).</li>
-    </ul>
+        <h2>2. Information We Do NOT Collect</h2>
+        <p>CLimagex does <strong>NOT</strong> collect, log, store on external servers, or monetize:</p>
+        <ul>
+            <li>Your web browsing history, search queries, or visited page URLs.</li>
+            <li>Personal form inputs, passwords, cookies, authentication tokens, or page text content.</li>
+            <li>The photos, videos, screenshots, PDF documents, or ZIP archives you capture or download.</li>
+            <li>Behavioral analytics, telemetry trackers, or third-party advertising identifiers.</li>
+        </ul>
 
-    <h2>5. Paid Subscriptions & Third-Party Payment Processing</h2>
-    <p>To unlock VIP Features, you can purchase a subscription. We use a secure third-party service, ExtensionPay (which utilizes <a href="https://stripe.com" target="_blank">Stripe</a>), to process payments.</p>
-    <ul>
-        <li>When you choose to purchase a subscription, you will be directed to a secure payment page hosted by our payment processor.</li>
-        <li>We do <strong>NOT</strong> collect, view, or store your sensitive payment information, such as your full credit card number.</li>
-        <li>We only receive non-sensitive information necessary to manage your subscription, such as your email address (if provided to the payment processor), the plan you purchased, and your subscription status (e.g., active, canceled). This information is used solely for account management and to provide you with access to VIP Features.</li>
-    </ul>
-    <p>We encourage you to review the privacy policy of our payment processor: <a href="https://stripe.com/privacy" target="_blank">Stripe Privacy Policy</a>.</p>
+        <h2>3. Local Media, Screenshot &amp; Clipboard Processing</h2>
+        <p>To deliver its core features when you interact with a webpage, CLimagex performs all media operations locally on your computer:</p>
+        <ul>
+            <li><strong>On-Page Media Detection:</strong> Content scripts inspect visual elements (<code>&lt;img&gt;</code>, <code>&lt;picture&gt;</code>, <code>&lt;video&gt;</code>, and CSS <code>background-image</code> styles) strictly to highlight, filter, and extract media assets at your request.</li>
+            <li><strong>Format Conversion &amp; EXIF Cleanse:</strong> WebP/AVIF-to-PNG/JPG transcoding and EXIF metadata removal run in local browser memory via HTML5 <code>OffscreenCanvas</code>.</li>
+            <li><strong>Screen Studio, PDF &amp; Bulk ZIP Compilation:</strong> Visible screen captures, auto-scrolled full-page stitches, multi-page PDF documents, and 500MB+ ZIP bundles are assembled locally using browser memory and temporary <code>IndexedDB</code> blobs that are automatically purged once the download finishes.</li>
+            <li><strong>Direct Clipboard Copy:</strong> When you explicitly click "Copy PNG," the transcoded image is written exclusively to your local system clipboard.</li>
+            <li><strong>User-Initiated Media Fetching:</strong> Files are fetched directly from the hosting website's CDN by your browser. In rare cases where a user explicitly requests format conversion or ZIP packaging on a cross-origin server that blocks direct browser fetches, the extension may route only that single public media asset request through a stateless CORS relay (<code>api.allorigins.win</code>) without transmitting cookies, credentials, or personal identifiers.</li>
+        </ul>
 
-    <h2>6. Permissions Explained</h2>
-    <p>Climagex requests the minimum permissions necessary for its functionality. Here is a transparent explanation of why each one is needed:</p>
-    <ul>
-        <li><strong><code>storage</code>:</strong> Essential to save your settings, such as your interaction method, download folder, and naming preferences, locally and securely in your browser.</li>
-        <li><strong><code>downloads</code>:</strong> Required for the core functionality: to use the browser's download API to save images from a URL to your computer.</li>
-        <li><strong><code>notifications</code>:</strong> Used to display helpful system notifications, such as a confirmation when a bulk download is complete.</li>
-        <li><strong>Host Permission (<code>&lt;all_urls&gt;</code>):</strong> This permission is necessary for the extension to find images and enable download functions (Cursor Mode, Hover Button) on <strong>any</strong> website you visit. The extension <strong>does not</strong> read the text content of these pages, track your browsing activity, or record your history. Its access is limited to identifying image elements for download purposes.</li>
-    </ul>
+        <h2>4. Local &amp; Browser-Synced Settings Storage</h2>
+        <p>CLimagex uses Chrome's built-in storage APIs (<code>chrome.storage.sync</code>, <code>chrome.storage.local</code>, and ephemeral <code>chrome.storage.session</code>) solely to remember your preferences on your device and across your signed-in Chrome profile:</p>
+        <ul>
+            <li>Engine power state, session-only tab isolation state, and UI theme (Daylight / Celestial Night).</li>
+            <li>Preferred save mode (Click to Save or Hover Button), click gesture, and cursor badge style (Climagex Logo or minimal crosshair).</li>
+            <li>Custom download subfolder path, file naming templates, sequential file counters, and daily free-tier quota counters.</li>
+            <li>Default screenshot resolution/format, format conversion rules, 4K Original Unlocker state, and minimum pixel size filters.</li>
+        </ul>
 
-    <h2>7. Data Sharing & Third-Party Services</h2>
-    <p>We do not share, sell, rent, or transfer any of your data, <strong>with the sole exception of the data required for payment processing as described in Section 5.</strong> The extension does not integrate with any third-party analytics, advertising, or tracking services.</p>
-    
-    <h2>8. Your Control Over Your Data</h2>
-    <p>You have complete control over your data. You can view, modify, and delete your saved settings at any time within the extension's popup or options page. Uninstalling the extension will permanently remove all of its locally stored data from your browser.</p>
+        <h2>5. Paid Licenses &amp; Third-Party Payment Processing (PLATINUM VIP)</h2>
+        <p>Optional upgrades to <strong>CLimagex PLATINUM VIP</strong> are managed via <a href="https://extensionpay.com" target="_blank" rel="noopener noreferrer">ExtensionPay</a> and processed securely by <a href="https://stripe.com" target="_blank" rel="noopener noreferrer">Stripe</a>:</p>
+        <ul>
+            <li>Checkout and license restoration take place on secure pages hosted directly by ExtensionPay and Stripe.</li>
+            <li>CLimagex <strong>never</strong> sees, collects, or stores your credit card numbers, bank details, or billing credentials.</li>
+            <li>ExtensionPay only provides the extension with your license entitlement state (such as your registration email for license lookup, subscription/lifetime status, and activation timestamp) to unlock PLATINUM features in your browser.</li>
+        </ul>
+        <p>For details on payment security, please review the <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe Privacy Policy</a>.</p>
 
-    <h2>9. Changes to This Policy</h2>
-    <p>If we make any significant changes to this privacy policy, we will update the "Last Updated" date at the top of this document and may provide a notice on the extension's listing in the respective browser stores.</p>
+        <h2>6. Manifest V3 Permissions Justification</h2>
+        <p>CLimagex requests only the technical permissions required to execute user-initiated media and screenshot actions:</p>
+        <ul>
+            <li><code>downloads</code> — Saves extracted images, stitched screenshots, PDFs, and compiled ZIP archives to your local Downloads directory or custom subfolder.</li>
+            <li><code>storage</code> — Saves your UI preferences, naming templates, filters, and license state locally in the browser.</li>
+            <li><code>activeTab</code> &amp; <code>tabs</code> — Coordinates active-tab media radar counts, session tab isolation, and viewport scrolling during full-page screenshot capture.</li>
+            <li><code>clipboardWrite</code> — Enables one-click copying of pure PNG images to your system clipboard when triggered by the user.</li>
+            <li><code>offscreen</code> — Creates temporary local Object URLs for large ZIP/PDF blobs and provides clipboard fallback support under Manifest V3 security rules.</li>
+            <li><code>declarativeNetRequest</code> — Applies standard origin/referer headers to user-requested gallery CDN assets so full-resolution originals load without broken hotlink blocks.</li>
+            <li><code>sidePanel</code> — Allows you to dock CLimagex inside Chrome's native Side Panel when desired.</li>
+            <li><code>notifications</code> &amp; <code>alarms</code> — Displays optional batch/update notifications and resets local daily free-tier counters at midnight.</li>
+            <li><code>Host Permissions (&lt;all_urls&gt;)</code> — Required so Click-to-Save, Hover Capsule, Bulk Extractor, and Full-Page Capture work seamlessly on any website you choose to visit without reading personal text or tracking browsing history.</li>
+        </ul>
 
-    <h2>10. Contact Information</h2>
-    <p>If you have any questions about this privacy policy, you can contact us at: <a href="mailto:luciscepesh@gmail.com">luciscepesh@gmail.com</a>.</p>
-    
+        <h2>7. Chrome Web Store User Data Policy (Limited Use Disclosure)</h2>
+        <p>CLimagex's use of information received from Google Chrome APIs strictly adheres to the <strong>Chrome Web Store User Data Policy</strong>, including the <strong>Limited Use</strong> requirements. CLimagex does not transfer user data to third parties (except as strictly necessary to verify optional PLATINUM VIP license status via ExtensionPay/Stripe), does not use data for serving advertisements, and never allows humans to read user data.</p>
+
+        <h2>8. Your Control &amp; Data Deletion</h2>
+        <p>You retain full control over all extension settings at any time via the CLimagex Popup and Studio Settings page. Uninstalling CLimagex from your browser immediately and permanently deletes all local preferences, counters, and cached storage associated with the extension.</p>
+
+        <h2>9. Updates to This Privacy Policy</h2>
+        <p>If we introduce new features that materially affect permission usage or data handling, we will update this document and revise the "Last Updated" date at the top of the page.</p>
+
+        <h2>10. Contact the Developer</h2>
+        <p>If you have any questions regarding this Privacy Policy or CLimagex's privacy practices, please contact us directly at: <a href="mailto:cepeshrc@gmail.com">cepeshrc@gmail.com</a>.</p>
+
+        <footer class="policy-footer">
+            &copy; 2025 &ndash; Present Vadym Trebushnyi (CepeshRC). All Rights Reserved Worldwide.
+        </footer>
+    </main>
+
 </body>
 </html>
