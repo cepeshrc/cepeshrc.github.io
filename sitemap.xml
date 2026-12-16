@@ -4,76 +4,72 @@
 
    <url>
       <loc>https://cepeshrc.github.io/</loc>
-      <lastmod>2026-03-22</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>1.0</priority>
+      <lastmod>2026-12-16</lastmod>
       <image:image>
          <image:loc>https://cepeshrc.github.io/og-image.png</image:loc>
-         <image:title>CepeshRC: Browser Extensions &amp; Digital Tools</image:title>
-         <image:caption>Home of advanced digital tools: Cxrompix, Anwingels, Lumuji, and RawVamp dark aesthetic photo editor.</image:caption>
+         <image:title>Vadym Trebushnyi (CepeshRC) — Senior Web &amp; Extension Studio</image:title>
+         <image:caption>Senior Architect building WebGL platforms, PWAs, and browser extensions since 2017: CupidWish, RawVamp, Cxrompix, and Anwingels.</image:caption>
+      </image:image>
+   </url>
+
+   <url>
+      <loc>https://cepeshrc.github.io/cupidwish/</loc>
+      <lastmod>2026-12-16</lastmod>
+      <image:image>
+         <image:loc>https://cupidwish.com/assets/img/seo/create-your-own-gift-box-basket-online-delivery.webp</image:loc>
+         <image:title>3D Digital Keepsakes &amp; Long-Distance Gifts: CupidWish Guide</image:title>
+         <image:caption>Interactive 360-degree 3D forever roses in starry glass paired with 60-second voice greeting cards and printable QR tags on CupidWish.com.</image:caption>
       </image:image>
    </url>
 
    <url>
       <loc>https://cepeshrc.github.io/rawvamp/</loc>
       <lastmod>2026-03-22</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.9</priority>
       <image:image>
          <image:loc>https://rawvamp.com/assets/img/marketing/darken-image-preview.webp</image:loc>
-         <image:title>Image Darkener: Darken Photo Online Free</image:title>
-         <image:caption>Instantly darken photos online, apply a shadow overlay, and use vintage camera filter AI for Y2K glitches and dark aesthetic edits.</image:caption>
+         <image:title>Image Darkener: Darken Photo Online Free | RawVamp</image:title>
+         <image:caption>Instantly darken photos online, apply shadow overlays, and craft Y2K PFPs and glitch effects in your browser.</image:caption>
       </image:image>
    </url>
 
    <url>
       <loc>https://cepeshrc.github.io/cxrompix/</loc>
       <lastmod>2026-03-22</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.9</priority>
       <image:image>
          <image:loc>https://cepeshrc.github.io/cxrompix/download-all-images-page-banner-1400x560.webp</image:loc>
-         <image:title>Cxrompix: Bulk Image Downloader &amp; Web Image Extractor</image:title>
-         <image:caption>Advanced bulk image downloader and picture scraper. Save any gallery as a ZIP archive instantly.</image:caption>
+         <image:title>Cxrompix: Website Image Extractor &amp; Batch Image Downloader</image:title>
+         <image:caption>Deep DOM web image extractor and bulk downloader to save galleries as a ZIP archive in one click.</image:caption>
       </image:image>
    </url>
 
    <url>
       <loc>https://cepeshrc.github.io/anwingels/</loc>
       <lastmod>2026-03-22</lastmod>
-      <changefreq>weekly</changefreq>
-      <priority>0.9</priority>
       <image:image>
          <image:loc>https://cepeshrc.github.io/anwingels/gemini-side-panel-extension.webp</image:loc>
          <image:title>Anwingels: Custom Themes &amp; Export Gemini Chat to PDF</image:title>
-         <image:caption>Customize Google Gemini with animated themes, dark mode, and seamless tools to export chat to PDF.</image:caption>
+         <image:caption>Customize Google Gemini with animated dark themes and export conversations cleanly to PDF.</image:caption>
       </image:image>
    </url>
 
    <url>
-      <loc>https://cepeshrc.github.io/lumuji/mr-tenna-shimeji</loc>
+      <loc>https://cepeshrc.github.io/lumuji/mr-tenna-shimeji.html</loc>
       <lastmod>2026-03-22</lastmod>
-      <changefreq>monthly</changefreq>
-      <priority>0.8</priority>
       <image:image>
          <image:loc>https://cepeshrc.github.io/lumuji_screen/lumuji_1.png</image:loc>
-         <image:title>Mr. Tenna Shimeji Anime Pet</image:title>
-         <image:caption>Interactive desktop pet and animated companion for your browser.</image:caption>
+         <image:title>Mr. Tenna Shimeji Browser Companion</image:title>
+         <image:caption>Interactive animated Shimeji pet for Chrome and Microsoft Edge.</image:caption>
       </image:image>
    </url>
 
    <url>
-      <loc>https://cepeshrc.github.io/cxrompix-privacy-policy</loc>
+      <loc>https://cepeshrc.github.io/cxrompix-privacy-policy.html</loc>
       <lastmod>2026-03-22</lastmod>
-      <changefreq>yearly</changefreq>
-      <priority>0.5</priority>
    </url>
 
    <url>
       <loc>https://cepeshrc.github.io/anwingels-privacy-policy.html</loc>
       <lastmod>2026-03-22</lastmod>
-      <changefreq>yearly</changefreq>
-      <priority>0.5</priority>
    </url>
 
 </urlset>
