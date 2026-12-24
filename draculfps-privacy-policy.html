@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DraculFPS — Privacy Policy &amp; Intellectual Property Notice</title>
+    <style>
+        :root {
+            --bg-color: #eef2f6;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --accent-crimson: #e11d48;
+            --accent-obsidian: #1e293b;
+            --border: #cbd5e1;
+            --code-bg: #ffe4e6;
+            --code-ink: #9f1239;
+            --callout-bg: #f8fafc;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 42px 22px;
+            line-height: 1.7;
+        }
+
+        .policy-sheet {
+            background-color: var(--card-bg);
+            border: 1px solid var(--border);
+            border-top: 4px solid var(--accent-crimson);
+            border-radius: 18px;
+            padding: 40px 42px;
+            box-shadow: 0 16px 38px -10px rgba(15, 23, 42, 0.1);
+        }
+
+        header {
+            border-bottom: 2px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 28px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            color: var(--text-main);
+            margin: 0 0 8px 0;
+            letter-spacing: -0.5px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: var(--text-main);
+            margin-top: 2.1rem;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 8px;
+        }
+
+        p, li {
+            font-size: 1rem;
+        }
+
+        ul {
+            padding-left: 20px;
+            margin-bottom: 1.5rem;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        .meta {
+            color: var(--text-muted);
+            font-size: 0.93rem;
+            font-weight: 600;
+            margin: 0;
+        }
+
+        .highlight {
+            background-color: var(--code-bg);
+            padding: 2px 7px;
+            border-radius: 5px;
+            color: var(--code-ink);
+            font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+            font-size: 0.88em;
+            font-weight: 700;
+        }
+
+        .badge {
+            display: inline-block;
+            background: linear-gradient(90deg, var(--accent-obsidian), var(--accent-crimson));
+            color: #ffffff;
+            padding: 5px 13px;
+            border-radius: 7px;
+            font-size: 0.78rem;
+            font-weight: 800;
+            letter-spacing: 0.5px;
+            margin-bottom: 14px;
+            text-transform: uppercase;
+        }
+
+        .legal-box {
+            background-color: var(--callout-bg);
+            border: 1px solid var(--border);
+            border-left: 4px solid var(--accent-crimson);
+            border-radius: 10px;
+            padding: 16px 20px;
+            margin: 20px 0;
+            font-size: 0.96rem;
+        }
+
+        a {
+            color: var(--accent-crimson);
+            font-weight: 600;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            margin-top: 40px;
+            padding-top: 18px;
+            border-top: 1px solid var(--border);
+            font-size: 0.9rem;
+            color: var(--text-muted);
+        }
+
+        @media (max-width: 640px) {
+            .policy-sheet {
+                padding: 26px 20px;
+            }
+            h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="policy-sheet">
+        <header>
+            <span class="badge">🦇 100% Local-First &amp; Zero-Tracking Architecture</span>
+            <h1>DraculFPS — Privacy Policy</h1>
+            <p class="meta">Effective &amp; Last Updated: December 24, 2026 &middot; Developer &amp; Copyright Owner: Vadym Trebushnyi (CepeshRC)</p>
+        </header>
+
+        <main>
+            <p>
+                <strong>DraculFPS</strong> (<em>FPS Counter &amp; 60FPS Video Booster: Live Game HUD &amp; GPU Limiter | DraculFPS</em>) is a proprietary Chrome and Chromium browser extension engineered to deliver smooth hardware-decoded 60FPS video playback on lower-end computers, real-time video and game frame-rate telemetry, per-domain 3D GPU blocking, custom 1–240 FPS animation capping, and local background tab memory cleanup.
+                This Privacy Policy explains transparently how DraculFPS handles data on your device.
+            </p>
+
+            <h2>1. Local-First &amp; Zero-Analytics Engineering</h2>
+            <p>
+                DraculFPS is engineered strictly on a <strong>100% Local-First Architecture</strong>. All JavaScript engines, stylesheets, fonts, icons, audio feedback synthesizers, frame-pacing calculators, and codec/GPU optimization modules are packaged directly inside the extension bundle.
+                <strong>DraculFPS executes zero remote code, embeds zero third-party analytics or ad SDKs, and never transmits your browsing history, watched videos, or performance metrics to any external server.</strong>
+            </p>
+
+            <h2>2. Data Stored Locally Inside Your Browser</h2>
+            <p><strong>We do NOT collect, log, rent, or sell your browsing history, media activity, or personal data.</strong></p>
+            <p>DraculFPS uses Chrome's built-in <span class="highlight">chrome.storage</span> API (<span class="highlight">sync</span> and <span class="highlight">local</span>) plus page-scoped storage strictly on your own device to remember your settings:</p>
+            <ul>
+                <li><strong>Engine &amp; UI Preferences (<span class="highlight">chrome.storage.sync</span>):</strong> Your master <span class="highlight">DRACFPS / DORMANT</span> state, dark/light Chrome Armor theme, on-page HUD visibility and screen corner, Weak-PC 60FPS H.264 shield state, video clarity strength, global FPS cap, QA stress sliders, and optional Split-View companion URL.</li>
+                <li><strong>Custom Website Rules (<span class="highlight">chrome.storage.sync</span>):</strong> Only the specific domain names where you explicitly configure a WebGL seal, WebGPU seal, or custom FPS limit, which you can view, export to JSON, or delete at any time in the Control Center.</li>
+                <li><strong>Local Device State (<span class="highlight">chrome.storage.local</span>):</strong> Popup versus Side Panel display mode, onboarding completion flag, daily free boost counter (reset locally at midnight), and ExtensionPay paid license status.</li>
+                <li><strong>Zero-Latency Page Boot Cache:</strong> Lightweight boolean flags stored locally so saved WebGL/WebGPU seals and H.264 codec preferences apply immediately at <span class="highlight">document_start</span> without frame stutter.</li>
+            </ul>
+
+            <h2>3. Data We Never Collect or Access</h2>
+            <ul>
+                <li>Browsing history, search queries, visited URLs, or watched video titles/streams.</li>
+                <li>Passwords, form inputs, payment card numbers, cookies, or authentication tokens on websites.</li>
+                <li>Microphone/camera recordings, screen recordings, or personal communications (WebRTC stats read only numeric frame rates and resolutions locally in volatile memory).</li>
+                <li>Advertising identifiers, behavioral telemetry, or cross-site tracking profiles.</li>
+            </ul>
+
+            <h2>4. Browser Permissions Explained Transparently</h2>
+            <p>DraculFPS requests only the minimum Manifest V3 permissions technically required for its user-facing features:</p>
+            <ul>
+                <li><span class="highlight">storage</span> — Saves your FPS cap preferences, HUD settings, custom per-site GPU rules, and daily boost counters locally in your browser.</li>
+                <li><span class="highlight">tabs</span> — Reads the active tab's hostname locally to apply your domain rules, discards idle non-audible/unpinned background tabs when you click <em>RAM Vampire Purge</em>, sets <span class="highlight">autoDiscardable: false</span> on active stream/game tabs, and opens local onboarding or optional Split-View Arena tabs.</li>
+                <li><span class="highlight">tabGroups</span> — Powers the optional, user-enabled <em>Auto-Group Active Streams &amp; Games</em> feature by organizing active media/game tabs into a visual <span class="highlight">🦇 DraculFPS</span> group without touching unrelated groups.</li>
+                <li><span class="highlight">sidePanel</span> — Allows you to dock the DraculFPS live oscilloscope and controls inside Chrome's native Side Panel in one click.</li>
+                <li><span class="highlight">alarms</span> — Runs a single lightweight daily timer (<span class="highlight">drc_midnight_reset</span>) to refresh the Free tier's 5 daily hardware boosts at local midnight in Manifest V3.</li>
+                <li><span class="highlight">notifications</span> — Displays a one-time local desktop notice only when DraculFPS installs a new version update so you stay informed of engine improvements.</li>
+                <li><span class="highlight">&lt;all_urls&gt;</span> — Required because HTML5 streams, WebRTC video, and embedded WebGL/WebGPU games run on any website and inside cross-origin CDN iframes, and require <span class="highlight">document_start</span> attachment before page scripts initialize software AV1/VP9 codecs or 3D contexts.</li>
+            </ul>
+
+            <h2>5. Optional User-Initiated Network Requests &amp; Licensing</h2>
+            <ul>
+                <li><strong>PLATINUM VIP Licensing (ExtensionPay &amp; Stripe):</strong> If you choose to purchase or restore a paid <strong>PLATINUM VIP</strong> license, checkout and license status checks are handled by <strong>ExtensionPay</strong> (<span class="highlight">https://extensionpay.com</span>) powered by <strong>Stripe</strong>. DraculFPS never sees or stores your credit card or banking details; it communicates only with <span class="highlight">https://extensionpay.com/*</span> via packaged local <span class="highlight">ExtPay.js</span> to verify paid license status (governed by <a href="https://extensionpay.com" target="_blank" rel="noopener noreferrer">ExtensionPay</a> and <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe Privacy Policies</a>).</li>
+                <li><strong>Manual HTTP Latency Probe:</strong> Inside the Control Center's QA Lab, clicking <em>Run 5-Sample Probe</em> sends five standard cache-busted HTTP <span class="highlight">HEAD/GET</span> requests from your browser directly to the endpoint URL you specify solely to calculate local response time and jitter. It never runs automatically in the background.</li>
+            </ul>
+
+            <div class="legal-box">
+                <strong>Google Chrome Web Store Limited Use Disclosure:</strong> The use of information received from Google APIs by DraculFPS adheres strictly to the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use" target="_blank" rel="noopener noreferrer">Chrome Web Store User Data Policy</a>, including the Limited Use requirements. DraculFPS does not transfer, sell, or use any user data for serving advertisements, creditworthiness lending, or third-party data brokerage.
+            </div>
+
+            <h2>6. Intellectual Property, Copyright &amp; Anti-Piracy Notice</h2>
+            <p>
+                <strong>All Rights Reserved:</strong> DraculFPS, including its source code, Manifest V3 architecture, algorithms, icons, brand identity, and UI/UX trade dress (<em>Dracul Chrome Armor &amp; Liquid Glass</em>), is the exclusive copyrighted property of <strong>Vadym Trebushnyi (CepeshRC)</strong>.
+                Reviewers, bloggers, and video creators are welcome to publish editorial reviews and demonstrations of the official extension; however, any unauthorized copying, cloning, re-skinning, decompilation, or reuse of DraculFPS code or UI assets—whether for commercial, portfolio, or demonstration purposes—is strictly prohibited and actively enforced via DMCA Takedown Notices (17 U.S.C. &sect; 512) and store removals.
+            </p>
+
+            <h2>7. Children's Privacy &amp; Policy Updates</h2>
+            <p>
+                DraculFPS is a general-audience browser utility, is not directed at children under 13, and does not knowingly collect personal information from children. Any future updates to this Privacy Policy will be published on this page with an updated effective date at the top.
+            </p>
+
+            <h2>8. Contact &amp; Security Bug Reports</h2>
+            <p>
+                For privacy questions, licensing inquiries, copyright matters, or reproducible bug reports, contact the developer directly at: <span class="highlight">cepeshrc@gmail.com</span>.
+            </p>
+        </main>
+
+        <footer>
+            &copy; 2026 - Present Vadym Trebushnyi (CepeshRC). All Rights Reserved Worldwide.
+        </footer>
+    </div>
+</body>
+</html>
