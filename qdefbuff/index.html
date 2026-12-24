@@ -1,0 +1,366 @@
+<!doctype html> <html lang="en"> <head> <meta charset="utf-8"> <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"> <title>Lock Chrome Tabs & Prevent Accidental Ctrl+W Close: QDefBuff</title> <meta name="description" content="Stop accidental Ctrl+W tab closes in Chrome and Edge: arm zero-click Pin-Lock, block Memory Saver RAM discards, auto-save form drafts, and restore closed tabs."> <meta name="author" content="Vadym Trebushnyi (CepeshRC)"> <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"> <link rel="canonical" href="https://cepeshrc.github.io/qdefbuff/"> <link rel="preconnect" href="https://fonts.googleapis.com/"> <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin> <link rel="preload" href="../assets/css/bootstrap.min.css" as="style"> <link rel="preload" href="../assets/fontawesome/css/all.min.css" as="style"> <link rel="preload" href="prevent-accidental-tab-close-session-recovery-banner-1400x560.webp" as="image" type="image/webp"> <meta property="og:type" content="website"> <meta property="og:site_name" content="CepeshRC Engineering Studio"> <meta property="og:title" content="QDefBuff — Lock Browser Tabs, Block Ctrl+W Closes & Save Sessions"> <meta property="og:description" content="Prevent accidental Ctrl+W/Cmd+W tab closes, stop Chrome Memory Saver from reloading live dashboards, back up form drafts locally, and restore multi-tab windows."> <meta property="og:url" content="https://cepeshrc.github.io/qdefbuff/"> <meta property="og:image" content="https://cepeshrc.github.io/qdefbuff/prevent-accidental-tab-close-session-recovery-banner-1400x560.webp"> <meta property="og:image:width" content="1400"> <meta property="og:image:height" content="560"> <meta name="twitter:card" content="summary_large_image"> <meta name="twitter:creator" content="@CepeshRC"> <meta name="twitter:title" content="QDefBuff — Lock Browser Tabs, Block Ctrl+W Closes & Save Sessions"> <meta name="twitter:description" content="Zero-click Instant Pin-Lock, Smart Store Search Pass, Anti-Discard RAM Shield, local Form Draft Vault, and 1-click Window Recovery for Chrome & Chromium."> <meta name="twitter:image" content="https://cepeshrc.github.io/qdefbuff/prevent-accidental-tab-close-session-recovery-banner-1400x560.webp"> <meta name="theme-color" content="#0b0d17"> <link rel="icon" type="image/webp" href="qdefbuff-chrome-tab-lock-shield-logo-512.webp"> <link rel="apple-touch-icon" href="../apple-touch-icon.png"> <link href="../assets/css/bootstrap.min.css" rel="stylesheet"> <link href="../assets/fontawesome/css/all.min.css" rel="stylesheet"> <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"> <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"SoftwareApplication","@id":"https://cepeshrc.github.io/qdefbuff/#software","name":"QDefBuff — Tab Lock, Prevent Accidental Tab Close & Session Recovery Vault","alternateName":"Quantum Defense Buffer","url":"https://cepeshrc.github.io/qdefbuff/","installUrl":"https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne","downloadUrl":"https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne","applicationCategory":"BrowserApplication","applicationSubCategory":"Productivity","operatingSystem":"Google Chrome, Microsoft Edge, Brave, Opera, Vivaldi (Windows, macOS, Linux, ChromeOS)","softwareVersion":"1.0.0","image":"https://cepeshrc.github.io/qdefbuff/qdefbuff-chrome-tab-lock-shield-logo-512.webp","screenshot":["https://cepeshrc.github.io/qdefbuff/lock-single-tab-chrome-prevent-ctrl-w-close.webp","https://cepeshrc.github.io/qdefbuff/timed-browser-tab-lock-chrome-tab-group-armor.webp","https://cepeshrc.github.io/qdefbuff/stop-chrome-memory-saver-sleeping-tabs-form-draft-vault.webp","https://cepeshrc.github.io/qdefbuff/zero-click-pin-lock-smart-search-pass-dark-mode.webp","https://cepeshrc.github.io/qdefbuff/custom-keyboard-shortcuts-lock-restore-privacy-visor.webp"],"description":"Manifest V3 browser tab lock, anti-discard memory shield, and strict local-first session and form draft recovery vault for Google Chrome and Chromium browsers.","featureList":["Smart Tab Close Protection against accidental Ctrl+W, Cmd+W, and close-button misclicks","Zero-Click Instant Pin-Lock (Alt+Shift+L) removing the tab close X button immediately","Smart Intra-Site Search Pass preventing false popups on Amazon, eBay, and web forms","Timed Tab Locks (15m, 1h, 3h, 8h) and Single-Tab Isolation mode","Anti-Discard RAM Lock stopping Chrome Memory Saver from unloading live background tabs","Local-first Session Blackbox and Form Draft Vault (excludes passwords and payment cards)","Tactical Privacy Blur Visor (Alt+Shift+V) and docked Side Panel controls"],"author":{"@type":"Person","@id":"https://cepeshrc.github.io/#architect","name":"Vadym Trebushnyi","alternateName":"CepeshRC","url":"https://cepeshrc.github.io/"},"publisher":{"@type":"Person","name":"Vadym Trebushnyi (CepeshRC)","url":"https://cepeshrc.github.io/"},"offers":[{"@type":"Offer","name":"Free Armor","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne"},{"@type":"Offer","name":"Platinum Citadel VIP (Monthly / Yearly / Lifetime)","price":"8.99","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne"}],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","bestRating":"5","worstRating":"1","ratingCount":"6","reviewCount":"6"},"review":[{"@type":"Review","url":"https://chromewebstore.google.com/reviews/750daae5-4ff2-4561-a543-56e40d120802","author":{"@type":"Person","name":"Verified Chrome Web Store User"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"This plugin is really great! It helped me save Chrome web pages perfectly! It also runs very stably and is extremely useful :)"},{"@type":"Review","url":"https://chromewebstore.google.com/reviews/5d92b373-8d5b-4af9-a3b5-ce4eac9a0540","author":{"@type":"Person","name":"Verified Engineering Team User"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Our whole team uses this to save the code we’ve written in our editors; the extension is a real help in protecting against accidental tab closures or crashes."},{"@type":"Review","url":"https://chromewebstore.google.com/reviews/666f0a28-cb91-416f-979c-0cd6300c6536","author":{"@type":"Person","name":"Verified Chrome Web Store User"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"This has been a huge help, as I used to frequently and accidentally close my browser while trying to close a player or viewer! Thanks 5+"},{"@type":"Review","url":"https://chromewebstore.google.com/reviews/b120daa5-909a-439d-9735-6029235e2b8e","author":{"@type":"Person","name":"Verified Online Shopper"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"finally a tab lock that doesn't throw a popup every single time I search something on amazon or ebay lol. ctrl+w muscle memory used to ruin my mornings, hasn't happened once all week :)"},{"@type":"Review","url":"https://chromewebstore.google.com/reviews/3486f846-9ca5-4d31-ad0a-b551b3f72955","author":{"@type":"Person","name":"Verified Dashboard Power User"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Installed this mostly because Chrome Memory Saver kept reloading my live dashboards and killing active uploads in the background :/ Turning on the pin-lock + RAM lock fixed both right away. Also nice that it actually tells you when a fresh tab needs a click instead of pretending it's locked like the old extension I had. Solid tool :D"},{"@type":"Review","url":"https://chromewebstore.google.com/reviews/cbb29fa0-ef0e-4001-9495-3d1197067722","author":{"@type":"Person","name":"Verified Multi-Monitor Developer"},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"I keep around 30-40 tabs open across two monitors for dev docs, cloud consoles, and support tickets. Tried three different \"prevent tab close\" extensions before QDefBuff and ended up uninstalling all of them within an hour because they either failed on newly opened background tabs or bugged out on normal form submits."}]},{"@type":"FAQPage","@id":"https://cepeshrc.github.io/qdefbuff/#faq","mainEntity":[{"@type":"Question","name":"How do I lock a tab in Google Chrome so I cannot close it by mistake?","acceptedAnswer":{"@type":"Answer","text":"Install QDefBuff from the Chrome Web Store and ensure the main switch reads BUFFED. Click anywhere once inside your webpage to arm standard Chrome close confirmation, or press Alt+Shift+L (Ctrl+Shift+L on Mac) to engage Instant Pin-Lock and remove the close X button immediately."}},{"@type":"Question","name":"Why did a newly opened tab close without a confirmation box before I clicked it?","acceptedAnswer":{"@type":"Answer","text":"Modern Chromium security blocks standard beforeunload confirmation dialogs until you interact with a page at least once. Unlike older scripts that pretend the page is locked and fail silently, QDefBuff displays an honest 1-Click Standby indicator and offers Zero-Click Instant Pin-Lock for immediate protection."}},{"@type":"Question","name":"Will QDefBuff interrupt me when searching for products on Amazon or submitting forms?","acceptedAnswer":{"@type":"Answer","text":"No. QDefBuff's Smart Intra-Site Search Pass automatically recognizes search bars, store filter buttons, pagination links, and standard form submissions so internal navigation stays completely smooth while accidental Ctrl+W or Cmd+W shortcuts remain blocked."}},{"@type":"Question","name":"How can I prevent Chrome Memory Saver from refreshing or sleeping my background tabs?","acceptedAnswer":{"@type":"Answer","text":"Keep Anti-Discard RAM Lock enabled inside the Shields tab. QDefBuff instructs Chrome Memory Saver and Edge Sleeping Tabs not to freeze, discard, or reload protected background tabs, keeping live market charts, file uploads, CRM portals, and active chats running."}},{"@type":"Question","name":"Can QDefBuff recover a whole browser window if I accidentally close Chrome?","acceptedAnswer":{"@type":"Answer","text":"Yes. Unlike simple tab-lock scripts that lose state when a window closes, QDefBuff logs both individual closed tabs and complete multi-tab browser windows inside the local Session Blackbox for instant one-click or Alt+Shift+Z restoration, plus named Workspace Snapshots."}},{"@type":"Question","name":"How does the Form Draft Vault save typed text without risking my passwords?","acceptedAnswer":{"@type":"Answer","text":"As you type into standard textareas, support tickets, or web editors on protected pages, QDefBuff backs up local drafts strictly inside your browser storage while automatically excluding password, credit-card, CVV, and authentication fields."}},{"@type":"Question","name":"How do I disable protection on websites where I open and close tabs rapidly?","acceptedAnswer":{"@type":"Answer","text":"Press Alt+Shift+W (Ctrl+Shift+W on Mac) on any website, right-click the browser tab, or open the Domains tab to add full domains like google.com or granular URL subpaths like store.com/cart to your Unbuffed Exception Whitelist."}},{"@type":"Question","name":"Does QDefBuff support Chrome Side Panel, Tab Groups, and Split View?","acceptedAnswer":{"@type":"Answer","text":"Yes. You can dock QDefBuff inside the Chrome Side Panel or Edge Sidebar anytime, and Platinum Citadel users can auto-organize locked tabs inside color-coded [QDB] Tab Groups and synchronize protection across paired Split View panes."}},{"@type":"Question","name":"What is Tactical Privacy Visor and when is it useful?","acceptedAnswer":{"@type":"Answer","text":"Tactical Privacy Visor (Alt+Shift+V in Platinum Citadel) places a frosted metallic lock screen over confidential tab content and masks the tab title before you share your screen on Zoom, Google Meet, or Microsoft Teams, or step away from your desk."}},{"@type":"Question","name":"How is QDefBuff better than Chrome's built-in 'Pin Tab' feature or legacy Manifest V2 extensions?","acceptedAnswer":{"@type":"Answer","text":"Chrome's native Pin Tab only shrinks the tab icon and hides the X button, meaning a single stray Ctrl+W or window exit still closes your pinned tab and wipes unsaved text. QDefBuff combines active Ctrl+W close interception, Anti-Discard RAM protection, local Form Draft backups, and full multi-window recovery on a clean, verified Manifest V3 engine with zero external data collection."}}]}]}</script> <style> :root {
+            --qdb-obsidian: #090b12;
+            --qdb-navy: #111625;
+            --qdb-ruby: #e11d62;
+            --qdb-ruby-deep: #9d0b3f;
+            --qdb-magenta: #ff3b82;
+            --qdb-emerald: #10b981;
+            --qdb-silver: #f4f7fb;
+            --qdb-platinum: #dce3ee;
+            --qdb-slate: #475569;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background-color: var(--qdb-silver);
+            color: #0f172a;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* 1. STICKY CHROME-GLASS TOPBAR */
+        .qdb-topbar {
+            background: rgba(9, 11, 18, 0.92);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(255, 59, 130, 0.28);
+        }
+
+        .qdb-topbar .navbar-brand {
+            font-weight: 800;
+            letter-spacing: 0.06em;
+            color: #fff !important;
+            font-size: 1.02rem;
+        }
+
+        /* 2. RUBY CHROME CITADEL HERO */
+        .qdb-hero {
+            padding: 7.2rem 0 5.2rem;
+            background:
+                radial-gradient(circle at 18% 22%, rgba(225, 29, 98, 0.28) 0%, transparent 52%),
+                radial-gradient(circle at 84% 18%, rgba(16, 185, 129, 0.14) 0%, transparent 46%),
+                linear-gradient(160deg, #07090f 0%, #160c1d 52%, #0a0e1a 100%);
+            color: #fff;
+            border-bottom: 2px solid rgba(255, 59, 130, 0.35);
+        }
+
+        .qdb-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 0.38rem 0.95rem;
+            border-radius: 999px;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            background: rgba(255, 255, 255, 0.07);
+            border: 1px solid rgba(255, 59, 130, 0.45);
+            color: #ffd1e1;
+        }
+
+        .qdb-pill-rating {
+            background: rgba(16, 185, 129, 0.14);
+            border-color: rgba(16, 185, 129, 0.5);
+            color: #a7f3d0;
+        }
+
+        .qdb-hero-logo {
+            width: 92px;
+            height: 92px;
+            border-radius: 22px;
+            filter: drop-shadow(0 10px 26px rgba(225, 29, 98, 0.55));
+            transition: transform 0.3s ease;
+        }
+
+        .qdb-hero-logo:hover {
+            transform: scale(1.06) rotate(-2deg);
+        }
+
+        .qdb-hero-title {
+            font-size: clamp(2.15rem, 4.5vw, 3.45rem);
+            line-height: 1.13;
+            font-weight: 800;
+            letter-spacing: -0.02em;
+        }
+
+        .qdb-chrome-gradient {
+            background: linear-gradient(92deg, #ffffff 0%, #ff6ea3 48%, #e2e8f0 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* 3. TACTILE CHROME & RUBY CTA BUTTONS */
+        .btn-qdb-primary {
+            background: linear-gradient(180deg, #f4256d 0%, #c81051 52%, #8e0837 100%);
+            border: 1px solid #ff7aa8;
+            color: #fff !important;
+            font-weight: 700;
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.42), 0 8px 26px rgba(225, 29, 98, 0.45);
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .btn-qdb-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), 0 14px 32px rgba(225, 29, 98, 0.65);
+        }
+
+        .btn-qdb-silver {
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(226, 232, 240, 0.45);
+            color: #f8fafc !important;
+            font-weight: 700;
+            transition: all 0.2s ease;
+        }
+
+        .btn-qdb-silver:hover {
+            background: rgba(255, 255, 255, 0.16);
+            color: #fff !important;
+            transform: translateY(-2px);
+        }
+
+        /* 4. HERO 1400x560 PROMO BANNER SHOWCASE */
+        .qdb-banner-frame {
+            margin-top: -3.1rem;
+            border-radius: 22px;
+            overflow: hidden;
+            background: #090b12;
+            border: 2px solid rgba(255, 59, 130, 0.5);
+            box-shadow: 0 26px 64px rgba(9, 11, 18, 0.34);
+        }
+
+        /* 5. FEATURE SCREENSHOT FRAMES (1280x800 ZERO-CLS) */
+        .qdb-screen-card {
+            border-radius: 18px;
+            overflow: hidden;
+            background: #0d111c;
+            border: 1px solid rgba(15, 23, 42, 0.14);
+            box-shadow: 0 18px 42px rgba(15, 23, 42, 0.12);
+            transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s ease;
+        }
+
+        .qdb-screen-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 26px 54px rgba(225, 29, 98, 0.18);
+        }
+
+        .qdb-icon-badge {
+            width: 52px;
+            height: 52px;
+            border-radius: 14px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #161d31 0%, #3a0d26 100%);
+            color: #ff6ea3;
+            font-size: 1.3rem;
+            flex-shrink: 0;
+            box-shadow: 0 6px 16px rgba(15, 23, 42, 0.18);
+        }
+
+        .qdb-kbd {
+            display: inline-block;
+            padding: 0.15rem 0.5rem;
+            font-size: 0.82rem;
+            font-weight: 700;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            color: #0f172a;
+            background: #e2e8f0;
+            border: 1px solid #cbd5e1;
+            border-bottom-width: 2px;
+            border-radius: 6px;
+        }
+
+        /* 6. VERIFIED REVIEWS WALL (E-E-A-T SOCIAL PROOF) */
+        .qdb-reviews-section {
+            background: linear-gradient(160deg, #090b12 0%, #171024 55%, #0b1120 100%);
+            color: #fff;
+            border-top: 2px solid rgba(255, 59, 130, 0.3);
+            border-bottom: 2px solid rgba(255, 59, 130, 0.3);
+        }
+
+        .qdb-review-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.13);
+            border-radius: 18px;
+            padding: 1.5rem;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.25s ease, border-color 0.25s ease;
+        }
+
+        .qdb-review-card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(255, 59, 130, 0.55);
+        }
+
+        .qdb-stars {
+            color: #fbbf24;
+            letter-spacing: 2px;
+            font-size: 0.9rem;
+        }
+
+        /* 7. BENCHMARK COMPARISON TABLE */
+        .qdb-compare-wrap {
+            border-radius: 18px;
+            overflow: hidden;
+            border: 1px solid #cbd5e1;
+            box-shadow: 0 14px 36px rgba(15, 23, 42, 0.07);
+            background: #fff;
+        }
+
+        .qdb-compare-table th {
+            background: #0f172a;
+            color: #fff;
+            font-weight: 700;
+            padding: 1rem 1.1rem;
+            border-bottom: 2px solid var(--qdb-ruby);
+            white-space: nowrap;
+        }
+
+        .qdb-compare-table td {
+            padding: 0.95rem 1.1rem;
+            vertical-align: middle;
+            border-bottom: 1px solid #e2e8f0;
+            font-size: 0.94rem;
+        }
+
+        .qdb-compare-winner {
+            background: #fff5f8 !important;
+            font-weight: 600;
+            color: #831843;
+        }
+
+        /* 8. PERSONA CARDS & TIER BOXES */
+        .qdb-persona-card {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            border-radius: 16px;
+            padding: 1.4rem;
+            height: 100%;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+        }
+
+        .qdb-tier-free {
+            background: #fff;
+            border: 1px solid #cbd5e1;
+            border-radius: 20px;
+            padding: 2rem;
+            height: 100%;
+        }
+
+        .qdb-tier-vip {
+            background: linear-gradient(155deg, #13192b 0%, #260d24 100%);
+            color: #fff;
+            border: 2px solid rgba(255, 59, 130, 0.65);
+            border-radius: 20px;
+            padding: 2rem;
+            height: 100%;
+            box-shadow: 0 22px 50px rgba(225, 29, 98, 0.2);
+        }
+
+        /* 9. FAQ ACCORDION */
+        .qdb-faq .accordion-item {
+            border: 1px solid #cbd5e1;
+            border-radius: 12px !important;
+            margin-bottom: 12px;
+            overflow: hidden;
+            background: #fff;
+        }
+
+        .qdb-faq .accordion-button {
+            font-weight: 700;
+            color: #0f172a;
+            background: #fff;
+            padding: 1.15rem 1.35rem;
+            box-shadow: none !important;
+        }
+
+        .qdb-faq .accordion-button:not(.collapsed) {
+            background: #fff1f5;
+            color: #be123c;
+            border-bottom: 1px solid #fecdd3;
+        }
+
+        /* 10. LIGHTBOX */
+        .qdb-zoomable {
+            cursor: zoom-in;
+        }
+
+        #qdb-lightbox {
+            position: fixed;
+            inset: 0;
+            background: rgba(7, 9, 15, 0.93);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            z-index: 99999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+        }
+
+        #qdb-lightbox.is-open {
+            display: flex;
+        }
+
+        #qdb-lightbox img {
+            max-width: 94vw;
+            max-height: 88vh;
+            border-radius: 14px;
+            border: 1.5px solid rgba(255, 59, 130, 0.6);
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.85);
+        }
+
+        .qdb-lb-close {
+            position: absolute;
+            top: 20px;
+            right: 24px;
+            width: 46px;
+            height: 46px;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+        }
+
+        .qdb-lb-close:hover {
+            background: var(--qdb-ruby);
+            border-color: var(--qdb-ruby);
+        } </style> </head> <body> <nav class="navbar navbar-expand-lg fixed-top qdb-topbar py-2"> <div class="container"> <a class="navbar-brand d-flex align-items-center" href="../index.html"> <i class="fa-solid fa-shield-halved text-danger me-2"></i> CEPESHRC STUDIO </a> <div class="d-flex align-items-center gap-2 ms-auto"> <a href="../index.html" class="btn btn-outline-light btn-sm rounded-pill px-3 fw-semibold"> <i class="fa-solid fa-arrow-left me-1"></i> Hub </a> <a href="https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne" target="_blank" rel="noreferrer" class="btn btn-qdb-primary btn-sm rounded-pill px-3"> <i class="fa-brands fa-chrome me-1"></i> Add to Chrome — Free </a> </div> </div> </nav> <header class="qdb-hero text-center"> <div class="container"> <div class="mb-3"> <img src="qdefbuff-chrome-tab-lock-shield-logo-512.webp" alt="QDefBuff Quantum Defense Buffer Chrome Tab Lock Shield Logo" width="512" height="512" class="qdb-hero-logo"> </div> <div class="d-flex justify-content-center flex-wrap gap-2 mb-4"> <span class="qdb-pill qdb-pill-rating"> <i class="fa-solid fa-star text-warning"></i> 5.0 / 5.0 VERIFIED STORE RATING (6 REVIEWS) </span> <span class="qdb-pill"> <i class="fa-solid fa-lock"></i> MANIFEST V3 TAB ARMOR </span> <span class="qdb-pill"> <i class="fa-solid fa-hard-drive"></i> 100% LOCAL-FIRST VAULT </span> </div> <h1 class="qdb-hero-title mx-auto mb-3" style="max-width: 920px;"> Lock Browser Tabs, Block <span class="qdb-chrome-gradient">Accidental Ctrl+W Closes</span> & Stop RAM Tab Sleep </h1> <p class="lead text-light opacity-90 mx-auto mb-4" style="max-width: 780px;"> <strong>QDefBuff (Quantum Defense Buffer)</strong> is a precision-tested tab lock, anti-discard memory shield, and local session recovery vault for Google Chrome, Microsoft Edge, and Chromium browsers—built to guard critical pages, live uploads, and typed form drafts without breaking store searches. </p> <div class="d-flex justify-content-center flex-wrap gap-3 mb-4"> <a href="https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne" target="_blank" rel="noreferrer" class="btn btn-qdb-primary btn-lg rounded-pill px-5 py-3"> <i class="fa-brands fa-chrome me-2"></i> Install QDefBuff on Chrome Web Store </a> <a href="#features" class="btn btn-qdb-silver btn-lg rounded-pill px-4 py-3"> Inspect All 5 Modules <i class="fa-solid fa-arrow-down ms-2"></i> </a> </div> <p class="small text-white-50 mb-0"> <i class="fa-solid fa-circle-check text-success me-1"></i> Works on Chrome, Edge, Brave & Vivaldi • Zero External Servers • Verified QA on Windows & macOS </p> </div> </header> <section class="container position-relative z-2 mb-5"> <div class="qdb-banner-frame mx-auto" style="max-width: 1040px;"> <img src="prevent-accidental-tab-close-session-recovery-banner-1400x560.webp" alt="QDefBuff Prevent Accidental Tab Close and Session Recovery Vault Banner for Chrome and Edge" width="1400" height="560" fetchpriority="high" class="img-fluid w-100 d-block qdb-zoomable"> </div> </section> <section id="features" class="container py-4 mb-5"> <div class="text-center mb-5"> <span class="badge rounded-pill px-3 py-2 fw-bold mb-2" style="background: #ffe4ec; color: #9d0b3f;"> ENGINEERED FOR CHROMIUM SECURITY MECHANICS </span> <h2 class="display-6 fw-bold">Why Basic Tab-Lock Scripts Fail—And How QDefBuff Solves It</h2> <p class="text-secondary mx-auto" style="max-width: 740px;"> Every module inside QDefBuff was thoroughly profiled and QA-tested to eliminate silent background closes, false e-commerce popups, and automatic Memory Saver reloads. </p> </div> <div class="row align-items-center g-5 py-4 mb-4"> <div class="col-lg-6 order-lg-2"> <div class="qdb-screen-card"> <img src="lock-single-tab-chrome-prevent-ctrl-w-close.webp" alt="QDefBuff Master BUFFED Switch and Isolate Buff to This Tab Only Mode in Google Chrome" width="1280" height="800" loading="lazy" class="img-fluid w-100 d-block qdb-zoomable"> </div> </div> <div class="col-lg-6 order-lg-1"> <div class="d-flex align-items-center gap-3 mb-3"> <div class="qdb-icon-badge"><i class="fa-solid fa-toggle-on"></i></div> <h3 class="h2 fw-bold mb-0">Master BUFFED Switch & Single-Tab Isolation</h3> </div> <p class="fs-5 text-dark"> Guard every open website globally, or isolate protection strictly to one critical workspace tab. </p> <p class="text-secondary"> Flip the tactile chrome lever to <strong>BUFFED</strong> via toolbar popup or <span class="qdb-kbd">Alt+Shift+B</span> to intercept stray <span class="qdb-kbd">Ctrl+W</span> / <span class="qdb-kbd">Cmd+W</span> keystrokes and accidental close-button clicks. Working rapidly across research tabs while protecting a single production console or client document? Toggle <strong>Isolate Buff to This Tab Only (session)</strong> so only your chosen tab stays sealed. </p> <p class="text-secondary mb-0"> The live status bar confirms <strong>Tab Buffed — Armor Sealed</strong> alongside quick-action triggers for <strong>Pin-Lock</strong>, <strong>Verify Seal</strong>, and <strong>Visor</strong>. </p> </div> </div> <div class="row align-items-center g-5 py-4 mb-4"> <div class="col-lg-6"> <div class="qdb-screen-card"> <img src="timed-browser-tab-lock-chrome-tab-group-armor.webp" alt="QDefBuff Timed Citadel Lock Countdown, QDB Tab Group Badge, and Snapshot Tabs Interface" width="1280" height="800" loading="lazy" class="img-fluid w-100 d-block qdb-zoomable"> </div> </div> <div class="col-lg-6"> <div class="d-flex align-items-center gap-3 mb-3"> <div class="qdb-icon-badge"><i class="fa-solid fa-stopwatch"></i></div> <h3 class="h2 fw-bold mb-0">Timed Tab Locks (15m–8h) & Native [QDB] Tab-Group Armor</h3> </div> <p class="fs-5 text-dark"> Schedule automatic tab locks for deep-work sprints, long uploads, or full 8-hour shifts. </p> <p class="text-secondary"> Choose <strong>15m</strong>, <strong>1h</strong>, <strong>3h</strong>, or <strong>8h</strong> under <strong>Timed Citadel Lock</strong>—or right-click any tab in your browser strip—to start a live second-by-second countdown timer. In Platinum Citadel, locked pages are automatically highlighted inside a color-coded <strong>[⛨ QDB] Tab Group</strong> right on your Chrome or Edge tab bar, with automatic pair synchronization for <strong>Split View</strong> workspaces. </p> <p class="text-secondary mb-0"> Need to reboot your machine? Click <strong>Snapshot Tabs</strong> to save named multi-tab window layouts locally and relaunch them in one click. </p> </div> </div> <div class="row align-items-center g-5 py-4 mb-4"> <div class="col-lg-6 order-lg-2"> <div class="qdb-screen-card"> <img src="stop-chrome-memory-saver-sleeping-tabs-form-draft-vault.webp" alt="Stop Chrome Memory Saver from Sleeping Background Tabs with Anti-Discard RAM Lock and Form Draft Blackbox" width="1280" height="800" loading="lazy" class="img-fluid w-100 d-block qdb-zoomable"> </div> </div> <div class="col-lg-6 order-lg-1"> <div class="d-flex align-items-center gap-3 mb-3"> <div class="qdb-icon-badge"><i class="fa-solid fa-memory"></i></div> <h3 class="h2 fw-bold mb-0">Anti-Discard RAM Shield & Local Form Draft Vault</h3> </div> <p class="fs-5 text-dark"> Stop Chrome Memory Saver and Edge Sleeping Tabs from killing live dashboards, uploads, and unsaved text. </p> <p class="text-secondary"> Inside the <strong>Shields</strong> control deck (shown in crisp <em>Brushed Silver Platinum</em> finish), <strong>Anti-Discard RAM Lock</strong> instructs Chromium not to freeze, discard, or reload protected background tabs—keeping trading charts, cloud terminals, webmail, and large file uploads alive. </p> <p class="text-secondary mb-0"> Simultaneously, <strong>Form Draft Blackbox</strong> auto-saves typed text inputs, code snippets, and support replies locally in your browser (strictly ignoring password, credit-card, and CVV fields), paired with desktop <strong>Closed-Tab Rescue Alerts</strong> and optional <strong>Tab Title Shield [⛨]</strong> markers. </p> </div> </div> <div class="row align-items-center g-5 py-4 mb-4"> <div class="col-lg-6"> <div class="qdb-screen-card"> <img src="zero-click-pin-lock-smart-search-pass-dark-mode.webp" alt="QDefBuff Obsidian Dark Theme Showing Zero-Click Pin-Lock and Smart Intra-Site Search Pass" width="1280" height="800" loading="lazy" class="img-fluid w-100 d-block qdb-zoomable"> </div> </div> <div class="col-lg-6"> <div class="d-flex align-items-center gap-3 mb-3"> <div class="qdb-icon-badge"><i class="fa-solid fa-thumbtack"></i></div> <h3 class="h2 fw-bold mb-0">Zero-Click Pin-Lock & Frictionless Store Search Pass</h3> </div> <p class="fs-5 text-dark"> No silent failures on unclicked background tabs—and zero annoying popups when shopping online. </p> <p class="text-secondary"> Modern Chromium blocks standard <code>beforeunload</code> dialogs until you click inside a newly opened tab at least once. While hobbyist extensions pretend the tab is locked and let it close without warning, QDefBuff displays an honest <strong>1-Click Standby Indicator</strong>—or lets you hit <strong>Pin-Lock</strong> to remove the close <code>X</code> button immediately with <strong>zero page clicks</strong>. </p> <p class="text-secondary mb-0"> Even better, <strong>Smart Intra-Site Search Pass</strong> recognizes search bars, Amazon/eBay product filters, pagination, and standard form buttons automatically, switching smoothly between light and <em>Obsidian Dark</em> themes or docking inside Chrome <strong>Side Panel</strong>. </p> </div> </div> <div class="row align-items-center g-5 py-4"> <div class="col-lg-6 order-lg-2"> <div class="qdb-screen-card"> <img src="custom-keyboard-shortcuts-lock-restore-privacy-visor.webp" alt="QDefBuff Global Tactical Keyboard Shortcuts Dashboard for Windows and macOS with Privacy Visor" width="1280" height="800" loading="lazy" class="img-fluid w-100 d-block qdb-zoomable"> </div> </div> <div class="col-lg-6 order-lg-1"> <div class="d-flex align-items-center gap-3 mb-3"> <div class="qdb-icon-badge"><i class="fa-solid fa-keyboard"></i></div> <h3 class="h2 fw-bold mb-0">Cross-Platform Hotkeys & Tactical Privacy Visor</h3> </div> <p class="fs-5 text-dark"> Instant muscle-memory control across Windows and macOS without typing conflicts. </p> <ul class="list-unstyled text-secondary mb-3"> <li class="mb-2"><span class="qdb-kbd">Alt+Shift+Q</span> <span class="small">(Ctrl+Shift+Q Mac)</span> — Open QDefBuff Popup or docked Side Panel</li> <li class="mb-2"><span class="qdb-kbd">Alt+Shift+L</span> <span class="small">(Ctrl+Shift+L Mac)</span> — Toggle Instant Zero-Click Pin-Lock & RAM Shield</li> <li class="mb-2"><span class="qdb-kbd">Alt+Shift+W</span> <span class="small">(Ctrl+Shift+W Mac)</span> — Add or remove current domain in Exception Whitelist</li> <li class="mb-2"><span class="qdb-kbd">Alt+Shift+V</span> <span class="small">(Ctrl+Shift+V Mac)</span> — Cloak screen & mask tab title with <strong>Tactical Privacy Visor</strong></li> <li class="mb-2"><span class="qdb-kbd">Alt+Shift+Z</span> <span class="small">(Ctrl+Shift+Z Mac)</span> — Restore last closed tab or multi-tab window from Blackbox</li> <li><span class="qdb-kbd">Alt+Shift+B</span> <span class="small">(Ctrl+Shift+B Mac)</span> — Switch Master Engine between BUFFED and UNBUFFED</li> </ul> <p class="small text-secondary mb-0"> Every command can be customized natively at <code>chrome://extensions/shortcuts</code> or <code>edge://extensions/shortcuts</code>. </p> </div> </div> </section> <section id="reviews" class="qdb-reviews-section py-5"> <div class="container py-4"> <div class="text-center mb-5"> <span class="qdb-pill qdb-pill-rating mb-3"> <i class="fa-solid fa-certificate"></i> 100% FIVE-STAR VERIFIED USER FEEDBACK </span> <h2 class="display-6 fw-bold text-white">Trusted Daily by Developers, Teams & Power Users</h2> <p class="text-white-50 mx-auto" style="max-width: 720px;"> Handcrafted and rigorously QA-verified—never vibe-coded without testing. Read what verified Chrome Web Store users say after switching to QDefBuff: </p> </div> <div class="row g-4"> <div class="col-md-6 col-lg-4"> <div class="qdb-review-card"> <div> <div class="d-flex justify-content-between align-items-center mb-3"> <span class="qdb-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span class="badge bg-success bg-opacity-25 text-light border border-success border-opacity-50">5.0 Verified</span> </div> <p class="text-light opacity-90 small mb-3"> “Installed this mostly because Chrome Memory Saver kept reloading my live dashboards and killing active uploads in the background :/ Turning on the pin-lock + RAM lock fixed both right away. Also nice that it actually tells you when a fresh tab needs a click instead of pretending it's locked like the old extension I had. Solid tool :D” </p> </div> <a href="https://chromewebstore.google.com/reviews/3486f846-9ca5-4d31-ad0a-b551b3f72955" target="_blank" rel="noreferrer" class="small text-warning text-decoration-none fw-semibold"> View on Chrome Web Store <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i> </a> </div> </div> <div class="col-md-6 col-lg-4"> <div class="qdb-review-card"> <div> <div class="d-flex justify-content-between align-items-center mb-3"> <span class="qdb-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span class="badge bg-success bg-opacity-25 text-light border border-success border-opacity-50">5.0 Verified</span> </div> <p class="text-light opacity-90 small mb-3"> “I keep around 30-40 tabs open across two monitors for dev docs, cloud consoles, and support tickets. Tried three different "prevent tab close" extensions before QDefBuff and ended up uninstalling all of them within an hour because they either failed on newly opened background tabs or bugged out on normal form submits.” </p> </div> <a href="https://chromewebstore.google.com/reviews/cbb29fa0-ef0e-4001-9495-3d1197067722" target="_blank" rel="noreferrer" class="small text-warning text-decoration-none fw-semibold"> View on Chrome Web Store <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i> </a> </div> </div> <div class="col-md-6 col-lg-4"> <div class="qdb-review-card"> <div> <div class="d-flex justify-content-between align-items-center mb-3"> <span class="qdb-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span class="badge bg-success bg-opacity-25 text-light border border-success border-opacity-50">5.0 Verified</span> </div> <p class="text-light opacity-90 small mb-3"> “finally a tab lock that doesn't throw a popup every single time I search something on amazon or ebay lol. ctrl+w muscle memory used to ruin my mornings, hasn't happened once all week :)” </p> </div> <a href="https://chromewebstore.google.com/reviews/b120daa5-909a-439d-9735-6029235e2b8e" target="_blank" rel="noreferrer" class="small text-warning text-decoration-none fw-semibold"> View on Chrome Web Store <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i> </a> </div> </div> <div class="col-md-6 col-lg-4"> <div class="qdb-review-card"> <div> <div class="d-flex justify-content-between align-items-center mb-3"> <span class="qdb-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span class="badge bg-success bg-opacity-25 text-light border border-success border-opacity-50">5.0 Verified</span> </div> <p class="text-light opacity-90 small mb-3"> “Our whole team uses this to save the code we’ve written in our editors; the extension is a real help in protecting against accidental tab closures or crashes.” </p> </div> <a href="https://chromewebstore.google.com/reviews/5d92b373-8d5b-4af9-a3b5-ce4eac9a0540" target="_blank" rel="noreferrer" class="small text-warning text-decoration-none fw-semibold"> View on Chrome Web Store <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i> </a> </div> </div> <div class="col-md-6 col-lg-4"> <div class="qdb-review-card"> <div> <div class="d-flex justify-content-between align-items-center mb-3"> <span class="qdb-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span class="badge bg-success bg-opacity-25 text-light border border-success border-opacity-50">5.0 Verified</span> </div> <p class="text-light opacity-90 small mb-3"> “This has been a huge help, as I used to frequently and accidentally close my browser while trying to close a player or viewer! Thanks 5+” </p> </div> <a href="https://chromewebstore.google.com/reviews/666f0a28-cb91-416f-979c-0cd6300c6536" target="_blank" rel="noreferrer" class="small text-warning text-decoration-none fw-semibold"> View on Chrome Web Store <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i> </a> </div> </div> <div class="col-md-6 col-lg-4"> <div class="qdb-review-card"> <div> <div class="d-flex justify-content-between align-items-center mb-3"> <span class="qdb-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span> <span class="badge bg-success bg-opacity-25 text-light border border-success border-opacity-50">5.0 Verified</span> </div> <p class="text-light opacity-90 small mb-3"> “This plugin is really great! It helped me save Chrome web pages perfectly! It also runs very stably and is extremely useful :)” </p> </div> <a href="https://chromewebstore.google.com/reviews/750daae5-4ff2-4561-a543-56e40d120802" target="_blank" rel="noreferrer" class="small text-warning text-decoration-none fw-semibold"> View on Chrome Web Store <i class="fa-solid fa-arrow-up-right-from-square ms-1"></i> </a> </div> </div> </div> </div> </section> <section class="container py-5 mt-3"> <div class="text-center mb-4"> <h2 class="fw-bold">QDefBuff vs. Built-In Browser Pinning & Basic Scripts</h2> <p class="text-secondary">See why standard browser pinning and single-purpose extensions still lose your work.</p> </div> <div class="qdb-compare-wrap table-responsive"> <table class="table mb-0 qdb-compare-table"> <thead> <tr> <th>Protection Capability</th> <th><i class="fa-solid fa-shield-halved text-danger me-1"></i> QDefBuff (MV3)</th> <th>Chrome Native "Pin Tab"</th> <th>Basic Close-Alert Scripts</th> <th>Form-Only Recovery Tools</th> </tr> </thead> <tbody> <tr> <td class="fw-bold">Blocks Stray Ctrl+W / Cmd+W</td> <td class="qdb-compare-winner"><i class="fa-solid fa-circle-check text-success me-1"></i> Active Guard + Pin-Lock</td> <td>No (closes immediately)</td> <td>Fails before first page click</td> <td>No close protection</td> </tr> <tr> <td class="fw-bold">Zero-Click Fresh Tab Protection</td> <td class="qdb-compare-winner"><i class="fa-solid fa-circle-check text-success me-1"></i> Instant Pin-Lock + Honest Standby</td> <td>Partial (hides X only)</td> <td>Silent failure on new tabs</td> <td>Not supported</td> </tr> <tr> <td class="fw-bold">Amazon / Store Search Navigation</td> <td class="qdb-compare-winner"><i class="fa-solid fa-circle-check text-success me-1"></i> Smart Intra-Site Search Pass</td> <td>Normal</td> <td>Constant false leave popups</td> <td>Normal</td> </tr> <tr> <td class="fw-bold">Stops Memory Saver Tab Sleep</td> <td class="qdb-compare-winner"><i class="fa-solid fa-circle-check text-success me-1"></i> Anti-Discard RAM Shield</td> <td>Still discarded under load</td> <td>No RAM discard lock</td> <td>No RAM discard lock</td> </tr> <tr> <td class="fw-bold">Local Form Draft & Window Vault</td> <td class="qdb-compare-winner"><i class="fa-solid fa-circle-check text-success me-1"></i> Both Form Text + Multi-Tab Windows</td> <td>Lost on window exit</td> <td>Lost on window exit</td> <td>Text fields only</td> </tr> <tr> <td class="fw-bold">Screen-Share Privacy Blur</td> <td class="qdb-compare-winner"><i class="fa-solid fa-circle-check text-success me-1"></i> Tactical Privacy Visor + Title Mask</td> <td>None</td> <td>None</td> <td>None</td> </tr> </tbody> </table> </div> </section> <section class="container py-5"> <div class="row align-items-center g-4 mb-5 p-4 rounded-4 bg-white border shadow-sm"> <div class="col-lg-5 text-center"> <img src="browser-tab-lock-session-vault-promo-440x280.webp" alt="QDefBuff Prevent Accidental Tab Close and Local Session Recovery Vault Compact Card" width="440" height="280" loading="lazy" class="img-fluid rounded-4 shadow qdb-zoomable"> </div> <div class="col-lg-7"> <span class="badge bg-dark text-white rounded-pill px-3 py-2 mb-2">30-SECOND SETUP</span> <h2 class="h3 fw-bold mb-3">How to Lock & Protect Any Browser Tab in Seconds</h2> <ol class="text-secondary mb-0 ps-3"> <li class="mb-2"><strong>Pin the Ruby Shield:</strong> Install QDefBuff from the Chrome Web Store and pin its icon to your browser toolbar.</li> <li class="mb-2"><strong>Verify BUFFED Status:</strong> Press <span class="qdb-kbd">Alt+Shift+Q</span> (<span class="qdb-kbd">Ctrl+Shift+Q</span> on Mac) to confirm the master switch is set to <strong>BUFFED</strong>.</li> <li class="mb-2"><strong>Click Once or Instant Pin-Lock:</strong> Click once inside any page to seal standard close confirmation, or press <span class="qdb-kbd">Alt+Shift+L</span> for immediate zero-click Pin-Lock and RAM protection.</li> <li><strong>Exclude Rapid-Browsing Sites:</strong> Press <span class="qdb-kbd">Alt+Shift+W</span> anytime to whitelist sites where you open and close tabs constantly.</li> </ol> </div> </div> <div class="row g-4"> <div class="col-md-6 col-lg-4"> <div class="qdb-persona-card"> <h3 class="h5 fw-bold"><i class="fa-solid fa-briefcase text-danger me-2"></i>Office & Remote Teams</h3> <p class="small text-secondary mb-0">Keep CRM portals, cloud spreadsheets, ticketing queues, and meeting notes safe across a full workday.</p> </div> </div> <div class="col-md-6 col-lg-4"> <div class="qdb-persona-card"> <h3 class="h5 fw-bold"><i class="fa-solid fa-terminal text-primary me-2"></i>Developers & SysAdmins</h3> <p class="small text-secondary mb-0">Lock cloud consoles, web code editors, localhost ports, and deployment logs inside Chrome Side Panel.</p> </div> </div> <div class="col-md-6 col-lg-4"> <div class="qdb-persona-card"> <h3 class="h5 fw-bold"><i class="fa-solid fa-chart-line text-success me-2"></i>Traders & Analysts</h3> <p class="small text-secondary mb-0">Stop Chrome Memory Saver from putting live market charts, order books, and real-time analytics to sleep.</p> </div> </div> <div class="col-md-6 col-lg-6"> <div class="qdb-persona-card"> <h3 class="h5 fw-bold"><i class="fa-solid fa-pen-nib text-warning me-2"></i>Writers, Students & Researchers</h3> <p class="small text-secondary mb-0">Safeguard academic citations, essays, support replies, and long AI prompts with automatic local Form Draft Vault backups.</p> </div> </div> <div class="col-md-12 col-lg-6"> <div class="qdb-persona-card"> <h3 class="h5 fw-bold"><i class="fa-solid fa-cart-shopping text-info me-2"></i>Online Shoppers & Everyday Users</h3> <p class="small text-secondary mb-0">Compare flights, hotels, and retail carts across dozens of pages without false search popups or lost progress.</p> </div> </div> </div> </section> <section class="container py-4 mb-5"> <div class="text-center mb-4"> <h2 class="fw-bold">Free Armor vs. Platinum Citadel VIP</h2> <p class="text-secondary">Dependable daily protection out of the box, with unrestricted command for heavy multi-window workflows.</p> </div> <div class="row g-4 align-items-stretch"> <div class="col-lg-5"> <div class="qdb-tier-free"> <span class="badge bg-secondary bg-opacity-10 text-dark border rounded-pill px-3 py-2 fw-bold mb-3">FREE FOREVER</span> <h3 class="h3 fw-bold">Free Armor</h3> <p class="text-secondary small mb-4">Everything needed for reliable everyday tab protection.</p> <ul class="list-unstyled small text-secondary mb-4"> <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Global accidental Ctrl+W / Cmd+W interception</li> <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Smart Intra-Site Search Pass (zero false store alerts)</li> <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Anti-Discard RAM Lock against Memory Saver</li> <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Honest 1-Click Standby Telemetry & [⛨] Title Shield</li> <li class="mb-2"><i class="fa-solid fa-check text-success me-2"></i>Closed-tab desktop undo notifications</li> <li><i class="fa-solid fa-check text-success me-2"></i>Up to 3 concurrent Timed/Pin-Lock slots & 3 domain exceptions</li> </ul> <a href="https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne" target="_blank" rel="noreferrer" class="btn btn-outline-dark rounded-pill w-100 py-2 fw-bold"> Install Free Armor </a> </div> </div> <div class="col-lg-7"> <div class="qdb-tier-vip"> <span class="badge bg-danger rounded-pill px-3 py-2 fw-bold mb-3"><i class="fa-solid fa-crown me-1"></i> UNRESTRICTED COMMAND</span> <h3 class="h3 fw-bold text-white">Platinum Citadel VIP</h3> <p class="text-white-50 small mb-4">Built for power users managing 30+ tabs, multi-monitor windows, and confidential client screens.</p> <div class="row g-2 small text-light mb-4"> <div class="col-sm-6"><i class="fa-solid fa-circle-check text-warning me-2"></i><strong>Unlimited</strong> Pin-Lock & Timed Lock slots</div> <div class="col-sm-6"><i class="fa-solid fa-circle-check text-warning me-2"></i><strong>Native [⛨ QDB] Tab-Group</strong> auto-armor</div> <div class="col-sm-6"><i class="fa-solid fa-circle-check text-warning me-2"></i><strong>Chrome Split-View</strong> companion pane sync</div> <div class="col-sm-6"><i class="fa-solid fa-circle-check text-warning me-2"></i><strong>50-Session Window Blackbox</strong> & Snapshots</div> <div class="col-sm-6"><i class="fa-solid fa-circle-check text-warning me-2"></i><strong>Unlimited Form Draft Vault</strong> history</div> <div class="col-sm-6"><i class="fa-solid fa-circle-check text-warning me-2"></i><strong>Granular URL Subpath Rules</strong> + JSON export</div> <div class="col-12 mt-2"><i class="fa-solid fa-circle-check text-warning me-2"></i><strong>Tactical Privacy Blur Visor</strong> (<span class="text-warning">Alt+Shift+V</span>) with instant title masking for Zoom, Meet & Teams</div> </div> <a href="https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne" target="_blank" rel="noreferrer" class="btn btn-qdb-primary rounded-pill px-4 py-2 fw-bold"> <i class="fa-brands fa-chrome me-2"></i> Get QDefBuff & Unlock Platinum Inside Extension </a> </div> </div> </div> </section> <section id="faq" class="container py-5 my-2"> <div class="row justify-content-center"> <div class="col-lg-9"> <div class="text-center mb-4"> <h2 class="fw-bold">Frequently Asked Questions (FAQ)</h2> <p class="text-secondary">Clear technical answers on tab locking, Chromium security rules, RAM protection, and local data privacy.</p> </div> <div class="accordion qdb-faq" id="qdbFaqAccordion"> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq1" aria-expanded="true"> 1. How do I lock a tab in Google Chrome so I cannot close it by mistake? </button> </h3> <div id="qdbFaq1" class="accordion-collapse collapse show" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> Install QDefBuff from the Chrome Web Store and ensure the master switch reads <strong>BUFFED</strong>. Click anywhere once inside your webpage to arm standard Chrome close confirmation, or press <strong>Alt+Shift+L</strong> (<strong>Ctrl+Shift+L</strong> on Mac) to engage Instant Pin-Lock and remove the close <code>X</code> button immediately. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq2" aria-expanded="false"> 2. Why did a newly opened tab close without a confirmation box before I clicked it? </button> </h3> <div id="qdbFaq2" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> Google Chrome's Chromium security engine blocks <code>beforeunload</code> confirmation dialogs until you interact with a page at least once. QDefBuff solves this transparently by displaying an honest <strong>Standby</strong> indicator until your first click and offering <strong>Zero-Click Instant Pin-Lock</strong> for immediate protection. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq3" aria-expanded="false"> 3. Will QDefBuff interrupt me when searching for products on Amazon or submitting forms? </button> </h3> <div id="qdbFaq3" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> No. <strong>Smart Intra-Site Search Pass</strong> detects search boxes, retail filter buttons, pagination links, and standard form submissions automatically so internal site navigation stays seamless while accidental <code>Ctrl+W</code> or <code>Cmd+W</code> shortcuts remain blocked. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq4" aria-expanded="false"> 4. How can I prevent Chrome Memory Saver from refreshing or sleeping my background tabs? </button> </h3> <div id="qdbFaq4" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> Keep <strong>Anti-Discard RAM Lock</strong> enabled inside the <strong>Shields</strong> tab. QDefBuff instructs Chrome Memory Saver and Edge Sleeping Tabs not to discard, freeze, or reload protected background tabs, preserving active web apps, file uploads, and live dashboards. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq5" aria-expanded="false"> 5. Can QDefBuff recover a whole browser window if I accidentally close Chrome? </button> </h3> <div id="qdbFaq5" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> Yes. Unlike basic tab-lock scripts that forget everything when a window exits, QDefBuff records both individual closed tabs and complete multi-tab browser windows inside the local <strong>Session Blackbox</strong> for one-click restoration (<span class="qdb-kbd">Alt+Shift+Z</span>), plus named Workspace Snapshots. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq6" aria-expanded="false"> 6. How does the Form Draft Vault save typed text without risking my passwords? </button> </h3> <div id="qdbFaq6" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> As you type into standard text fields, code editors, or ticket replies on protected pages, QDefBuff saves local drafts strictly inside your browser's local storage while automatically ignoring password, credit-card, CVV, and authentication inputs. Zero data is ever sent to external servers. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq7" aria-expanded="false"> 7. How do I disable protection on websites where I open and close tabs rapidly? </button> </h3> <div id="qdbFaq7" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> Press <strong>Alt+Shift+W</strong> (<strong>Ctrl+Shift+W</strong> on Mac) on any website, right-click the tab in your browser bar, or open the <strong>Domains</strong> tab to add full domains like <code>google.com</code> or specific URL subpaths like <code>store.com/cart</code> to your Unbuffed Exception Whitelist. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq8" aria-expanded="false"> 8. Does QDefBuff support Chrome Side Panel, Tab Groups, and Split View? </button> </h3> <div id="qdbFaq8" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> Yes. You can dock QDefBuff inside Chrome Side Panel or Edge Sidebar anytime, and Platinum Citadel users can auto-badge locked tabs in colored <strong>[⛨ QDB] Tab Groups</strong> and synchronize protection across paired Split View tabs. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq9" aria-expanded="false"> 9. What is Tactical Privacy Visor and when is it useful? </button> </h3> <div id="qdbFaq9" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> <strong>Tactical Privacy Visor</strong> (<span class="qdb-kbd">Alt+Shift+V</span> in Platinum Citadel) places a frosted metallic lock screen over confidential tab content and masks the tab title before you share your screen on Zoom, Meet, or Teams, or step away from your desk. </div> </div> </div> <div class="accordion-item"> <h3 class="accordion-header"> <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#qdbFaq10" aria-expanded="false"> 10. How is QDefBuff better than Chrome's built-in "Pin Tab" feature or legacy Manifest V2 extensions? </button> </h3> <div id="qdbFaq10" class="accordion-collapse collapse" data-bs-parent="#qdbFaqAccordion"> <div class="accordion-body text-secondary"> Chrome's native <em>Pin Tab</em> only shrinks the tab icon and hides the close button—one stray <code>Ctrl+W</code> or accidental window close still destroys your tab and unsaved text. Legacy Manifest V2 extensions are deprecated by Google and often break modern sites. QDefBuff unites active <code>Ctrl+W</code> close protection, RAM-discard locking, local form draft backups, and multi-window recovery on a clean, verified <strong>Manifest V3</strong> architecture. </div> </div> </div> </div> </div> </div> </section> <section class="py-5 text-center text-white" style="background: linear-gradient(145deg, #160c1d 0%, #07090f 100%); border-top: 1px solid rgba(255,59,130,0.35);"> <div class="container py-4"> <h2 class="display-6 fw-bold mb-3">Never Lose an Important Browser Tab or Draft Again</h2> <p class="lead text-white-50 mx-auto mb-4" style="max-width: 660px;"> Add QDefBuff to Google Chrome or Chromium in two clicks. Questions, feature ideas, or bug bounty reports? Reach our engineering team directly at <a href="mailto:cepeshrc@gmail.com" class="text-warning fw-bold text-decoration-underline">cepeshrc@gmail.com</a>. </p> <div class="d-flex justify-content-center flex-wrap gap-3"> <a href="https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne" target="_blank" rel="noreferrer" class="btn btn-qdb-primary btn-lg rounded-pill px-5 py-3"> <i class="fa-brands fa-chrome me-2"></i> Add QDefBuff to Chrome — Free </a> <a href="../index.html#hire" class="btn btn-qdb-silver btn-lg rounded-pill px-4 py-3"> <i class="fa-solid fa-code me-2"></i> Engineered by CepeshRC Studio </a> </div> </div> </section> <footer class="text-center bg-white py-4 border-top"> <div class="container"> <p class="mb-2 fw-bold text-dark">© 2017–2026 Vadym Trebushnyi (CepeshRC). All rights reserved.</p> <p class="small text-secondary mb-2"> QDefBuff (Quantum Defense Buffer) source architecture, UI design, and visual assets belong exclusively to CepeshRC. </p> <p class="small mb-0"> <a href="../index.html" class="text-secondary text-decoration-none mx-2 fw-semibold">CepeshRC Main Hub</a> <span class="text-muted">|</span> <a href="https://chromewebstore.google.com/detail/plelcfpegpengaeghbabloeheipmabne" target="_blank" rel="noreferrer" class="text-secondary text-decoration-none mx-2">Chrome Web Store</a> <span class="text-muted">|</span> <a href="mailto:cepeshrc@gmail.com" class="text-secondary text-decoration-none mx-2">Contact & Bug Bounty</a> </p> </div> </footer> <div id="qdb-lightbox" role="dialog" aria-modal="true" aria-label="Screenshot Preview"> <button type="button" class="qdb-lb-close" id="qdb-lb-close-btn" aria-label="Close Preview"><i class="fa-solid fa-xmark"></i></button> <img id="qdb-lb-target" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="QDefBuff Screenshot Preview"> </div> <script src="../assets/js/bootstrap.bundle.min.js" defer></script> <script> document.addEventListener('DOMContentLoaded', () => {
+            const lb = document.getElementById('qdb-lightbox');
+            const lbImg = document.getElementById('qdb-lb-target');
+            const closeBtn = document.getElementById('qdb-lb-close-btn');
+
+            function closeLb() {
+                lb.classList.remove('is-open');
+                document.body.style.overflow = '';
+            }
+
+            document.querySelectorAll('.qdb-zoomable').forEach(img => {
+                img.addEventListener('click', () => {
+                    lbImg.src = img.src;
+                    lbImg.alt = img.alt || 'QDefBuff Extension Preview';
+                    lb.classList.add('is-open');
+                    document.body.style.overflow = 'hidden';
+                });
+            });
+
+            closeBtn.addEventListener('click', closeLb);
+            lb.addEventListener('click', (e) => {
+                if (e.target === lb) closeLb();
+            });
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && lb.classList.contains('is-open')) closeLb();
+            });
+        }); </script> </body> </html> 

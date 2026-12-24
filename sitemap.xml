@@ -4,11 +4,56 @@
 
    <url>
       <loc>https://cepeshrc.github.io/</loc>
-      <lastmod>2026-12-16</lastmod>
+      <lastmod>2026-12-25</lastmod>
       <image:image>
          <image:loc>https://cepeshrc.github.io/og-image.png</image:loc>
          <image:title>Vadym Trebushnyi (CepeshRC) — Senior Web &amp; Extension Studio</image:title>
-         <image:caption>Senior Architect building WebGL platforms, PWAs, and browser extensions since 2017: CupidWish, RawVamp, Cxrompix, and Anwingels.</image:caption>
+         <image:caption>Senior Architect building WebGL platforms, PWAs, and browser extensions since 2017: CupidWish, RawVamp, QDefBuff, Cxrompix, and Anwingels.</image:caption>
+      </image:image>
+   </url>
+
+   <url>
+      <loc>https://cepeshrc.github.io/qdefbuff/</loc>
+      <lastmod>2026-12-25</lastmod>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/prevent-accidental-tab-close-session-recovery-banner-1400x560.webp</image:loc>
+         <image:title>Lock Chrome Tabs &amp; Prevent Accidental Ctrl+W Close: QDefBuff</image:title>
+         <image:caption>QDefBuff (Quantum Defense Buffer) Manifest V3 browser tab lock, Anti-Discard RAM Shield, and local Session &amp; Form Draft Recovery Vault for Chrome and Edge.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/qdefbuff-chrome-tab-lock-shield-logo-512.webp</image:loc>
+         <image:title>QDefBuff Chrome Tab Lock &amp; Session Vault Shield Logo</image:title>
+         <image:caption>Official ruby-chrome shield emblem of QDefBuff (Quantum Defense Buffer) by CepeshRC.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/lock-single-tab-chrome-prevent-ctrl-w-close.webp</image:loc>
+         <image:title>Lock Single Tab in Chrome &amp; Block Accidental Ctrl+W Closes</image:title>
+         <image:caption>Master BUFFED switch and Isolate Buff to This Tab Only mode protecting active Chrome workspaces against stray Ctrl+W or Cmd+W shortcuts.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/timed-browser-tab-lock-chrome-tab-group-armor.webp</image:loc>
+         <image:title>Timed Browser Tab Lock (15m–8h) &amp; Native Chrome Tab-Group Armor</image:title>
+         <image:caption>Live countdown tab locks, color-coded QDB Chrome Tab Group badges, and local multi-window Workspace Snapshots.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/stop-chrome-memory-saver-sleeping-tabs-form-draft-vault.webp</image:loc>
+         <image:title>Stop Chrome Memory Saver Sleeping Tabs &amp; Auto-Save Form Drafts</image:title>
+         <image:caption>Anti-Discard RAM Lock keeping live dashboards and uploads awake in the background alongside the local-first Form Draft Blackbox.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/zero-click-pin-lock-smart-search-pass-dark-mode.webp</image:loc>
+         <image:title>Zero-Click Instant Pin-Lock &amp; Frictionless Store Search Pass</image:title>
+         <image:caption>Obsidian Dark theme showing Honest 1-Click Standby telemetry, immediate zero-click Pin-Lock, and Smart Intra-Site Search Pass for Amazon and eBay.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/custom-keyboard-shortcuts-lock-restore-privacy-visor.webp</image:loc>
+         <image:title>Cross-Platform Tab Lock Keyboard Shortcuts &amp; Tactical Privacy Visor</image:title>
+         <image:caption>Global Windows and macOS hotkeys for Instant Pin-Lock, Domain Exceptions, Session Restore, and Tactical Privacy Blur Visor.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/qdefbuff/browser-tab-lock-session-vault-promo-440x280.webp</image:loc>
+         <image:title>QDefBuff Browser Tab Lock &amp; Local Session Vault Overview</image:title>
+         <image:caption>Quick-start protection overview for Google Chrome, Microsoft Edge, and Chromium browsers.</image:caption>
       </image:image>
    </url>
 
