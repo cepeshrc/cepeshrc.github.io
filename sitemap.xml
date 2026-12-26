@@ -1,17 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-
    <url>
       <loc>https://cepeshrc.github.io/</loc>
       <lastmod>2026-12-25</lastmod>
       <image:image>
          <image:loc>https://cepeshrc.github.io/og-image.png</image:loc>
          <image:title>Vadym Trebushnyi (CepeshRC) — Senior Web &amp; Extension Studio</image:title>
-         <image:caption>Senior Architect building WebGL platforms, PWAs, and browser extensions since 2017: CupidWish, RawVamp, QDefBuff, Cxrompix, and Anwingels.</image:caption>
+         <image:caption>Senior Architect building WebGL platforms, PWAs, and browser extensions since 2017: CupidWish, RawVamp, DraculFPS, QDefBuff, Cxrompix, and Anwingels.</image:caption>
       </image:image>
    </url>
-
+   <url>
+      <loc>https://cepeshrc.github.io/draculfps/</loc>
+      <lastmod>2026-12-25</lastmod>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/draculfps-60fps-video-booster-game-hud-banner-1400x560.webp</image:loc>
+         <image:title>DraculFPS: 60FPS Video Booster, Live Game FPS HUD &amp; GPU Limiter</image:title>
+         <image:caption>All-in-one Manifest V3 browser FPS counter, Weak-PC 60FPS H.264 video booster, per-site WebGL/WebGPU blocker, and 1-240 FPS frame rate limiter for Chrome and Edge.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/draculfps-fps-counter-shield-logo.webp</image:loc>
+         <image:title>DraculFPS Chrome Armor Shield Logo</image:title>
+         <image:caption>Official metallic Chrome Armor shield emblem of DraculFPS 60FPS Video Booster and Game HUD by CepeshRC.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/live-fps-counter-hud-overlay-youtube-60fps.webp</image:loc>
+         <image:title>Fullscreen Live Browser FPS Counter HUD &amp; Frame-Time Oscilloscope</image:title>
+         <image:caption>Click-through on-page Chrome Armor FPS HUD displaying real-time FPS, millisecond frame pacing, Time-to-60FPS speed, and live jitter graph on YouTube and WebGL games.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/video-stream-fps-telemetry-dropped-frames-analyzer.webp</image:loc>
+         <image:title>Authentic Video Stream FPS Telemetry &amp; Dropped Frames Analyzer</image:title>
+         <image:caption>HTML5 requestVideoFrameCallback telemetry separating true encoded source FPS from monitor VSync repeats alongside resolution, dropped frames, p95 jitter, and GPU model.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/weak-pc-youtube-60fps-h264-hardware-acceleration-studio.webp</image:loc>
+         <image:title>Weak-PC 60FPS YouTube H.264 Hardware Shield &amp; Anti-Discard Studio</image:title>
+         <image:caption>DraculFPS Control Center forcing smooth hardware H.264 60FPS decoding on older laptops while suppressing ambient glow and protecting active tabs from Chrome Memory Saver.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/per-site-webgl-webgpu-blocker-browser-fps-limiter.webp</image:loc>
+         <image:title>Per-Site WebGL &amp; WebGPU Blocker and 1–240 FPS Browser Limiter</image:title>
+         <image:caption>Block heavy 3D shaders per website to prevent laptop overheating, cap browser refresh rate to 30 or 60 FPS, open Split-View Arena, and rotate HTML5 videos 90–270 degrees.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/time-to-60fps-benchmark-single-tab-isolation-mode.webp</image:loc>
+         <image:title>Single-Tab Isolation Mode &amp; Time-to-60FPS Stabilization Benchmark</image:title>
+         <image:caption>Master DORMANT to DRACFPS relic switch with Isolate to This Tab Only session mode and millisecond Time-to-60FPS readiness probe.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/smooth-60fps-chrome-hardware-booster-card-440x280.webp</image:loc>
+         <image:title>Smooth 60FPS Chrome Hardware Video &amp; Game Booster Overview</image:title>
+         <image:caption>Quick hardware performance card for DraculFPS 60FPS video acceleration, live game HUD, and 1-click idle tab RAM purge.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/draculfps-bat-speedometer-crest-3d.webp</image:loc>
+         <image:title>DraculFPS 3D Bat Speedometer Hardware Crest</image:title>
+         <image:caption>3D glossy chrome bat speedometer badge symbolizing zero-overhead background sleep in Weak-PC mode.</image:caption>
+      </image:image>
+      <image:image>
+         <image:loc>https://cepeshrc.github.io/draculfps/draculfps-crimson-gold-3d-wordmark.webp</image:loc>
+         <image:title>DraculFPS Crimson &amp; Gold 3D Metallic Emblem</image:title>
+         <image:caption>3D tactile metallic DraculFPS studio wordmark for browser gamers, stream viewers, and QA engineers.</image:caption>
+      </image:image>
+   </url>
    <url>
       <loc>https://cepeshrc.github.io/qdefbuff/</loc>
       <lastmod>2026-12-25</lastmod>
@@ -56,7 +108,6 @@
          <image:caption>Quick-start protection overview for Google Chrome, Microsoft Edge, and Chromium browsers.</image:caption>
       </image:image>
    </url>
-
    <url>
       <loc>https://cepeshrc.github.io/cupidwish/</loc>
       <lastmod>2026-12-16</lastmod>
@@ -66,7 +117,6 @@
          <image:caption>Interactive 360-degree 3D forever roses in starry glass paired with 60-second voice greeting cards and printable QR tags on CupidWish.com.</image:caption>
       </image:image>
    </url>
-
    <url>
       <loc>https://cepeshrc.github.io/rawvamp/</loc>
       <lastmod>2026-03-22</lastmod>
@@ -76,7 +126,6 @@
          <image:caption>Instantly darken photos online, apply shadow overlays, and craft Y2K PFPs and glitch effects in your browser.</image:caption>
       </image:image>
    </url>
-
    <url>
       <loc>https://cepeshrc.github.io/cxrompix/</loc>
       <lastmod>2026-03-22</lastmod>
@@ -86,7 +135,6 @@
          <image:caption>Deep DOM web image extractor and bulk downloader to save galleries as a ZIP archive in one click.</image:caption>
       </image:image>
    </url>
-
    <url>
       <loc>https://cepeshrc.github.io/anwingels/</loc>
       <lastmod>2026-03-22</lastmod>
@@ -96,7 +144,6 @@
          <image:caption>Customize Google Gemini with animated dark themes and export conversations cleanly to PDF.</image:caption>
       </image:image>
    </url>
-
    <url>
       <loc>https://cepeshrc.github.io/lumuji/mr-tenna-shimeji.html</loc>
       <lastmod>2026-03-22</lastmod>
@@ -106,15 +153,12 @@
          <image:caption>Interactive animated Shimeji pet for Chrome and Microsoft Edge.</image:caption>
       </image:image>
    </url>
-
    <url>
       <loc>https://cepeshrc.github.io/cxrompix-privacy-policy.html</loc>
       <lastmod>2026-03-22</lastmod>
    </url>
-
    <url>
       <loc>https://cepeshrc.github.io/anwingels-privacy-policy.html</loc>
       <lastmod>2026-03-22</lastmod>
    </url>
-
 </urlset>
