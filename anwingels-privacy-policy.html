@@ -1,145 +1,420 @@
 <!DOCTYPE html>
-<html lang="en">
+<!--!
+ * --------------------------------------------------------------------------
+ * 👑 ANWINGELS | PROPRIETARY MARKUP & TRADE DRESS PROTECTION
+ * --------------------------------------------------------------------------
+ *
+ * @project   Anwingels - Google Gemini Themes, Custom Dark Mode, Wide Chat & PDF Export
+ * @version   3.1.0 (Gold Master)
+ * @author    Vadym Trebushnyi (CepeshRC)
+ * @copyright © 2026 - Present Vadym Trebushnyi (CepeshRC). All Rights Reserved Worldwide.
+ * @license   STRICTLY PROPRIETARY & CONFIDENTIAL / CLOSED SOURCE.
+ *
+ * --------------------------------------------------------------------------
+ * ⚖️ LEGAL WARNING, ANTI-PIRACY & DMCA TAKEDOWN NOTICE:
+ * This HTML document structure and "Anwingels Liquid Chrome, Brushed Platinum
+ * & Bootstrap 2 Tactile Bevel" UI/UX trade dress are the exclusive property
+ * of Vadym Trebushnyi (CepeshRC), protected under International Copyright
+ * Treaties and the Digital Millennium Copyright Act (17 U.S.C. § 512).
+ * --------------------------------------------------------------------------
+-->
+<html lang="en" data-cprc-architect="Vadym Trebushnyi (CepeshRC)">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Anwingels: Premium Themes, Live Editor & Export Gemini Chat</title>
-    <link href="assets/fontawesome/css/all.min.css" rel="stylesheet">
+    <title>Privacy Policy | Anwingels by CepeshRC</title>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
-        
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f9fafb;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px 40px;
+        /* ZERO EXTERNAL REQUESTS: Pure Local System & Extension Typography */
+        @font-face {
+            font-family: 'Inter';
+            font-weight: 400;
+            font-display: swap;
+            src: local('Inter'), local('Inter-Regular'), url('assets/fonts/inter/Inter-Regular.ttf') format('truetype');
         }
-        h1, h2 {
-            color: #111827;
+        @font-face {
+            font-family: 'Inter';
             font-weight: 700;
-            padding-bottom: 8px;
-            margin-top: 30px;
-            margin-bottom: 16px;
+            font-display: swap;
+            src: local('Inter Bold'), local('Inter-Bold'), url('assets/fonts/inter/Inter-Bold.ttf') format('truetype');
         }
-        h1 {
-            font-size: 1.8rem;
+        @font-face {
+            font-family: 'Orbitron';
+            font-weight: 700;
+            font-display: swap;
+            src: local('Orbitron Bold'), local('Orbitron-Bold'), url('assets/fonts/orbitron/Orbitron-Bold.ttf') format('truetype');
+        }
+
+        :root {
+            --pp-bg: #e9eef5;
+            --pp-card: linear-gradient(180deg, rgba(255, 255, 255, 0.96) 0%, rgba(242, 246, 252, 0.92) 100%);
+            --pp-well: #dfe6f0;
+            --pp-tile: linear-gradient(180deg, #ffffff 0%, #f8fafc 49%, #eff4fa 51%, #e8eef6 100%);
+            --pp-border: rgba(100, 116, 139, 0.30);
+            --pp-text-main: #0f172a;
+            --pp-text-body: #334155;
+            --pp-text-muted: #64748b;
+            --pp-gold-badge: linear-gradient(180deg, #fef3c7 0%, #fde68a 100%);
+            --pp-gold-border: rgba(217, 119, 6, 0.45);
+            --pp-gold-text: #92400e;
+            --pp-link: #0284c7;
+            --pp-code-bg: #eef2f7;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 36px 18px 56px;
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.68;
+            color: var(--pp-text-body);
+            background-color: var(--pp-bg);
+            background-image: radial-gradient(ellipse at 50% 0%, rgba(255, 255, 255, 0.92) 0%, transparent 70%);
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .cprc-policy-shell {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 42px 46px;
+            border-radius: 26px;
+            background: var(--pp-card);
+            border: 1px solid var(--pp-border);
+            box-shadow:
+                0 22px 52px rgba(15, 23, 42, 0.10),
+                0 4px 12px rgba(15, 23, 42, 0.05),
+                inset 0 2px 2px #ffffff,
+                inset 0 -3px 6px rgba(100, 116, 139, 0.14);
+        }
+
+        .cprc-policy-header {
             text-align: center;
-            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 26px;
+            margin-bottom: 28px;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.10);
+        }
+
+        .cprc-shield-medallion {
+            width: 62px;
+            height: 62px;
+            margin: 0 auto 14px;
+            border-radius: 18px;
             display: flex;
             align-items: center;
             justify-content: center;
-            gap: 12px;
+            background: var(--pp-tile);
+            border: 1px solid var(--pp-border);
+            box-shadow:
+                inset 0 1.5px 0 #ffffff,
+                inset 0 -2px 2px rgba(100, 116, 139, 0.20),
+                0 6px 16px rgba(15, 23, 42, 0.08);
+            color: var(--pp-text-main);
         }
-        h1 i.fa-shield-halved {
-            font-size: 0.8em;
-            color: #6b7280;
-            margin-bottom: 4px;
+
+        .cprc-trust-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 12px;
+            border-radius: 99px;
+            background: var(--pp-gold-badge);
+            border: 1px solid var(--pp-gold-border);
+            box-shadow: inset 0 1px 0 #ffffff;
+            color: var(--pp-gold-text);
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
         }
+
+        h1 {
+            font-family: 'Orbitron', 'Inter', sans-serif;
+            font-size: 1.75rem;
+            color: var(--pp-text-main);
+            text-shadow: 0 1px 0 #ffffff;
+            margin: 0 0 8px;
+            letter-spacing: -0.2px;
+        }
+
+        .meta-info {
+            font-size: 0.9rem;
+            color: var(--pp-text-muted);
+            margin: 0;
+        }
+
+        .cprc-summary-well {
+            padding: 18px 22px;
+            margin-bottom: 28px;
+            border-radius: 18px;
+            background: var(--pp-well);
+            border: 1px solid rgba(100, 116, 139, 0.24);
+            box-shadow:
+                inset 0 2px 5px rgba(15, 23, 42, 0.12),
+                0 1px 0 #ffffff;
+        }
+
+        .cprc-summary-well strong {
+            color: var(--pp-text-main);
+        }
+
+        .cprc-summary-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 12px;
+        }
+
+        .cprc-summary-item {
+            padding: 11px 13px;
+            border-radius: 12px;
+            background: var(--pp-tile);
+            border: 1px solid var(--pp-border);
+            box-shadow:
+                inset 0 1.5px 0 #ffffff,
+                inset 0 -2px 2px rgba(100, 116, 139, 0.16),
+                0 3px 8px rgba(15, 23, 42, 0.05);
+            font-size: 0.85rem;
+            font-weight: 700;
+            color: var(--pp-text-main);
+            text-align: center;
+        }
+
         h2 {
-            font-size: 1.2rem;
-            border-bottom: none;
+            font-size: 1.18rem;
+            font-weight: 700;
+            color: var(--pp-text-main);
+            text-shadow: 0 1px 0 #ffffff;
+            margin: 30px 0 12px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.08);
         }
+
         p, li {
             font-size: 0.95rem;
-            color: #4b5563;
+            color: var(--pp-text-body);
         }
-        .meta-info {
-            text-align: center;
-            color: #6b7280;
-            margin-bottom: 30px;
-            font-size: 0.9rem;
-        }
+
         ul {
-            padding-left: 25px;
-            list-style: disc;
+            padding-left: 22px;
+            margin: 10px 0 16px;
         }
+
         li {
-            margin-bottom: 10px;
+            margin-bottom: 9px;
         }
-        code {
-            background-color: #f3f4f6;
-            padding: 3px 6px;
-            border-radius: 6px;
-            font-family: 'Courier New', Courier, monospace;
-            font-size: 0.9em;
-            border: 1px solid #e5e7eb;
-        }
+
         strong {
-            color: #111827;
-            font-weight: 600;
+            color: var(--pp-text-main);
+            font-weight: 700;
         }
+
+        code {
+            background-color: var(--pp-code-bg);
+            color: #0f172a;
+            padding: 2px 7px;
+            border-radius: 6px;
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 0.86em;
+            border: 1px solid rgba(100, 116, 139, 0.28);
+            box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.06), 0 1px 0 #ffffff;
+        }
+
+        .cprc-perm-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 14px 0 20px;
+            border-radius: 14px;
+            overflow: hidden;
+            border: 1px solid var(--pp-border);
+            background: #ffffff;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
+        }
+
+        .cprc-perm-table th,
+        .cprc-perm-table td {
+            padding: 11px 14px;
+            text-align: left;
+            font-size: 0.9rem;
+            border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+            vertical-align: top;
+        }
+
+        .cprc-perm-table th {
+            background: linear-gradient(180deg, #f8fafc 0%, #e8eef6 100%);
+            color: var(--pp-text-main);
+            font-weight: 700;
+            text-shadow: 0 1px 0 #ffffff;
+        }
+
+        .cprc-perm-table tr:last-child td {
+            border-bottom: none;
+        }
+
         a {
-            color: #3b82f6;
+            color: var(--pp-link);
+            font-weight: 700;
             text-decoration: none;
         }
+
         a:hover {
             text-decoration: underline;
+        }
+
+        .cprc-policy-footer {
+            margin-top: 36px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(15, 23, 42, 0.10);
+            text-align: center;
+            font-size: 0.84rem;
+            color: var(--pp-text-muted);
+        }
+
+        @media (max-width: 680px) {
+            .cprc-policy-shell {
+                padding: 28px 20px;
+            }
+            .cprc-summary-grid {
+                grid-template-columns: 1fr;
+            }
+            .cprc-perm-table th,
+            .cprc-perm-table td {
+                display: block;
+                width: 100%;
+            }
         }
     </style>
 </head>
 <body>
 
-    <h1><i class="fa-solid fa-shield-halved"></i> Privacy Policy for Anwingels</h1>
-    <p class="meta-info">
-        <strong>Last Updated:</strong> March 2026
-    </p>
+    <main class="cprc-policy-shell">
+        <header class="cprc-policy-header">
+            <div class="cprc-shield-medallion" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                    <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+            </div>
+            <div class="cprc-trust-pill">100% Client-Side Local Architecture</div>
+            <h1>Privacy Policy for Anwingels</h1>
+            <p class="meta-info">
+                <strong>Product:</strong> Anwingels (v3.1.0) &bull;
+                <strong>Developer:</strong> Vadym Trebushnyi (CepeshRC) &bull;
+                <strong>Last Updated:</strong> December 2026
+            </p>
+        </header>
 
-    <h2>1. Our Commitment to Your Privacy</h2>
-    <p>This Privacy Policy describes how the "Anwingels: Premium Themes, Live Editor & Export Gemini Chat" browser extension ("we," "our," or "the extension") handles your information. Your privacy is our absolute priority. The extension is engineered with a strict "Client-Side First" architecture, meaning all visual modifications, UI editing, and PDF rendering functions operate entirely locally on your device without collecting, tracking, or transmitting your personal AI prompts to external servers.</p>
+        <section class="cprc-summary-well" aria-label="Privacy Highlights">
+            <strong>Privacy Guarantee at a Glance:</strong> Anwingels operates strictly inside your own web browser. Your AI conversations, prompts, files, and Google Workspace data never leave your device and never touch any CepeshRC server.
+            <div class="cprc-summary-grid">
+                <div class="cprc-summary-item">Zero Chat &amp; Prompt Collection</div>
+                <div class="cprc-summary-item">Zero External Analytics SDKs</div>
+                <div class="cprc-summary-item">100% Local Rendering &amp; Export</div>
+            </div>
+        </section>
 
-    <h2>2. Information We Do NOT Collect</h2>
-    <p>The Anwingels extension is built to be secure and private. We do <strong>NOT</strong> collect, view, store, or transmit your personal information, AI chat history, conversation logs, or any data you enter into Google Gemini. We do not use hidden analytics trackers or inject advertisements into your browser.</p>
-    
-    <h2>3. Theme Injection & PDF Generation</h2>
-    <p>To provide its core functionality, the extension must programmatically interact with the Document Object Model (DOM) of the Google Gemini web page. This is strictly necessary for:</p>
-    <ul>
-        <li><strong>Visual Modification:</strong> Injecting custom CSS stylesheets and adjusting element properties in real-time when you use the Live Style Editor or change the Display Size.</li>
-        <li><strong>PDF Exporting:</strong> The extension locates the specific chat container on the page, clones the HTML structure, and utilizes a local JavaScript library (<code>html2pdf</code>) to render a canvas and generate a downloadable PDF file directly in your browser's memory.</li>
-    </ul>
-    <p>This entire process occurs <strong>strictly locally within your browser</strong>. At no point are the contents of your conversations sent to our servers for processing or rendering.</p>
+        <h2>1. Our Commitment to Your Privacy</h2>
+        <p>This Privacy Policy explains how the <strong>Anwingels: Google Gemini Themes, Custom Dark Mode, Wide Chat &amp; PDF Export</strong> browser extension ("Anwingels", "we", "our", or "the extension"), engineered by Vadym Trebushnyi (CepeshRC), handles information. Anwingels is built on a strict local-first, zero-telemetry architecture: every theme switch, live CSS adjustment, layout expansion, and document export runs entirely on your local device without reading, collecting, or transmitting your personal or enterprise conversations.</p>
 
-    <h2>4. Local Data Storage Only</h2>
-    <p>To provide a seamless workflow, the extension stores your custom preferences <strong>locally on your device</strong> using the browser's built-in secure storage API (<code>chrome.storage</code>). This data never leaves your computer and includes:</p>
-    <ul>
-        <li>Your active selected theme and global "Extension Enabled" toggle state.</li>
-        <li>Your custom color palettes, background choices, and custom theme names created in the Live Editor.</li>
-        <li>Your ergonomic settings, including your preferred font scale (Display Size).</li>
-        <li>Your PDF Export settings (e.g., margins, quality presets, dark mode toggle, and preferred filename).</li>
-    </ul>
+        <h2>2. Information We Do NOT Collect</h2>
+        <p>We do <strong>NOT</strong> collect, read, log, transmit, or sell any of the following:</p>
+        <ul>
+            <li>Your Google Gemini or Google Workspace prompts, AI responses, uploaded attachments, or conversation history.</li>
+            <li>Your browsing history outside the supported Google Gemini domains.</li>
+            <li>Your Google account credentials, cookies, session tokens, or personal identity details.</li>
+            <li>Behavioral telemetry, keystrokes, or third-party advertising identifiers (the extension bundles all fonts and icons locally and makes zero calls to Google Fonts, CDNs, or analytics trackers).</li>
+        </ul>
 
-    <h2>5. Premium Access & Third-Party Payment Processing</h2>
-    <p>To unlock advanced capabilities and Platinum VIP features (such as the Live Style Editor, exclusive animated themes, and advanced PDF tuning), users can purchase a premium upgrade. We utilize a verified third-party service, ExtensionPay (which relies on <a href="https://stripe.com" target="_blank">Stripe</a> infrastructure), to process all payments securely.</p>
-    <ul>
-        <li>When purchasing an access tier, you interact directly with secure payment gateways hosted by our processor (<code>extensionpay.com</code>).</li>
-        <li>We do <strong>NOT</strong> collect, view, or store your sensitive financial data (such as full credit card numbers).</li>
-        <li>We only receive a cryptographic token confirming your active subscription status to unlock the premium features within the extension interface.</li>
-    </ul>
-    <p>We encourage you to review the privacy policy of our payment processor: <a href="https://stripe.com/privacy" target="_blank">Stripe Privacy Policy</a>.</p>
+        <h2>3. Local DOM Styling &amp; Conversation Export Mechanics</h2>
+        <p>To deliver real-time visual customization and document exports on <code>gemini.google.com</code> and <code>business.gemini.google</code>, Anwingels interacts locally with the page Document Object Model (DOM) exclusively inside your browser tab:</p>
+        <ul>
+            <li><strong>Themes, Live CSS Studio &amp; Pro Layout:</strong> The extension injects local stylesheets and CSS custom variables to apply 34+ themes, custom color palettes, Ultrawide chat/table widths (65% to 98%), Zen Focus Mode, Sticky Code headers, and font scaling (12px to 22px).</li>
+            <li><strong>Clean PDF &amp; Markdown (.MD) Export:</strong> When you click Export PDF, Anwingels applies a clean local <code>@media print</code> layout rule (hiding sidebars and input bars) and invokes your browser's native print-to-PDF engine (<code>window.print()</code>). When you click Export .MD, Anwingels formats the visible conversation turns in memory using a local browser <code>Blob</code> to download a <code>.md</code> file directly to your disk. Zero chat text is ever uploaded anywhere.</li>
+        </ul>
 
-    <h2>6. Transparent Permissions Explanation</h2>
-    <p>Anwingels requests only the specific permissions explicitly required for its operation. Here is the technical justification for each:</p>
-    <ul>
-        <li><strong><code>storage</code>:</strong> Essential for saving your visual preferences, custom UI colors, and PDF settings locally so you don't have to re-configure them every time you open Gemini.</li>
-        <li><strong><code>tabs</code> & <code>activeTab</code>:</strong> Required temporarily to detect when you navigate to the Google Gemini website, allowing the extension to activate its features and UI.</li>
-        <li><strong><code>sidePanel</code>:</strong> Allows the extension to open its control dashboard in the browser's native side panel, providing a comfortable, non-intrusive workspace alongside your chat.</li>
-        <li><strong><code>scripting</code>:</strong> The core API required to securely inject the chosen CSS stylesheets and the local PDF rendering scripts into the active page.</li>
-        <li><strong>Host Permission (<code>https://gemini.google.com/*</code>):</strong> Required to strictly limit the extension's scope. This ensures Anwingels only ever interacts with the official Google Gemini website and cannot access or modify any other tabs or websites you visit.</li>
-    </ul>
+        <h2>4. Local &amp; Browser-Synced Storage Only</h2>
+        <p>Anwingels uses Chrome's native storage APIs (<code>chrome.storage.local</code> and <code>chrome.storage.sync</code>) solely to remember your interface settings:</p>
+        <ul>
+            <li>Active theme ID, popup/panel silver or dark tone, and the master <code>Anwi / DeAnwi</code> power state.</li>
+            <li>Custom light/dark color palettes, saved custom themes, and Vault palette drafts.</li>
+            <li>Ergonomic workspace preferences: conversation width percentage, Ultrawide toggle, Zen Focus state, Sticky Code state, font size scale, Side Panel viewport preference, and Floating Quick Orb edge coordinates.</li>
+            <li>Local daily demo timestamps and cached VIP license status flag.</li>
+        </ul>
 
-    <h2>7. Data Sharing & Third-Party Services</h2>
-    <p>We do not share, sell, rent, or transfer any of your data. The only exception is the non-sensitive subscription status data required for ExtensionPay to verify your Platinum VIP access (as described in Section 5). The extension contains zero third-party tracking or advertising SDKs.</p>
-    
-    <h2>8. Your Control Over Your Data</h2>
-    <p>You have absolute control over your environment. You can modify, overwrite, or delete your custom themes at any time within the extension's dashboard. Uninstalling Anwingels from your browser will instantly and permanently wipe all its locally stored configurations and customizations from your device.</p>
+        <h2>5. Platinum VIP Licensing &amp; Payment Processing</h2>
+        <p>Optional upgrades to <strong>Anwingels Platinum</strong> (Monthly, Annual, or One-Time Lifetime) are processed by <strong>ExtensionPay</strong> (<code>extensionpay.com</code>), which operates on PCI-DSS Level 1 certified <a href="https://stripe.com" target="_blank" rel="noopener noreferrer">Stripe</a> infrastructure.</p>
+        <ul>
+            <li>When purchasing or restoring a license, you interact directly with secure checkout pages hosted by ExtensionPay and Stripe.</li>
+            <li>CepeshRC <strong>never</strong> receives, views, or stores your credit card numbers or banking details.</li>
+            <li>The extension only queries ExtensionPay to verify your boolean subscription status (e.g., paid status, plan state, and optional login email used solely by ExtensionPay to restore your license across browsers).</li>
+        </ul>
+        <p>You may review the independent privacy disclosures of <a href="https://stripe.com/privacy" target="_blank" rel="noopener noreferrer">Stripe Privacy Policy</a> and <a href="https://extensionpay.com" target="_blank" rel="noopener noreferrer">ExtensionPay</a>.</p>
 
-    <h2>9. Changes to This Policy</h2>
-    <p>If we introduce significant architectural changes that affect how local data is handled, we will update the "Last Updated" date at the top of this document and notify users via the extension's Chrome Web Store listing.</p>
+        <h2>6. Complete Manifest V3 Permissions Disclosure</h2>
+        <p>Anwingels follows the principle of least privilege and requests only the exact permissions declared in <code>manifest.json</code>:</p>
 
-    <h2>10. Contact Information</h2>
-    <p>For technical support or privacy-related inquiries, please contact the lead developer at: <a href="mailto:luciscepesh@gmail.com">luciscepesh@gmail.com</a>.</p>
-    
+        <table class="cprc-perm-table">
+            <thead>
+                <tr>
+                    <th>Permission</th>
+                    <th>Strict Technical Purpose</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>storage</code></td>
+                    <td>Saves your selected theme, custom CSS colors, Vault drafts, font size, Ultrawide width, and Orb coordinates locally and across your signed-in Chrome profile.</td>
+                </tr>
+                <tr>
+                    <td><code>tabs</code></td>
+                    <td>Checks whether the active tab is an official Google Gemini URL to display the live controls (or fallback screen) and synchronizes instant theme updates across open Gemini tabs.</td>
+                </tr>
+                <tr>
+                    <td><code>sidePanel</code></td>
+                    <td>Enables optional docking of the Anwingels control suite inside Chrome's native Side Panel alongside your active conversation.</td>
+                </tr>
+                <tr>
+                    <td><code>alarms</code></td>
+                    <td>Manages accurate Manifest V3 service-worker timers for the free 5-minute daily demo sessions and toolbar badge countdowns without background CPU drain.</td>
+                </tr>
+                <tr>
+                    <td><code>notifications</code></td>
+                    <td>Displays optional system notifications when a custom Live Editor draft is safely stored in your local Vault upon sandbox expiration.</td>
+                </tr>
+                <tr>
+                    <td><code>contextMenus</code></td>
+                    <td>Adds quick right-click shortcuts strictly on Google Gemini pages for toggling Zen Focus Mode, Ultrawide layout, themes, and PDF export.</td>
+                </tr>
+                <tr>
+                    <td><code>https://gemini.google.com/*</code><br><code>https://business.gemini.google/*</code></td>
+                    <td>Strictly scopes content scripts and theme stylesheets to official personal and Google Workspace Gemini pages—preventing access to any other websites you visit.</td>
+                </tr>
+                <tr>
+                    <td><code>https://extensionpay.com/*</code></td>
+                    <td>Required exclusively by the open ExtensionPay client module to authenticate and restore your Platinum VIP license status.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2>7. Data Sharing &amp; Chrome Web Store Limited Use Compliance</h2>
+        <p>We do not sell, rent, trade, or transfer user data to any third parties, data brokers, or advertising platforms. Anwingels' use of information received from Google APIs adheres strictly to the <strong>Chrome Web Store User Data Policy</strong>, including the <strong>Limited Use</strong> requirements.</p>
+
+        <h2>8. Your Control &amp; Complete Data Deletion</h2>
+        <p>You retain full control over your local preferences at all times. You can reset custom colors, delete saved themes, or switch the extension into <code>DeAnwi</code> standby mode with a single click. Uninstalling Anwingels from your browser immediately removes its local storage data from your device.</p>
+
+        <h2>9. Policy Updates</h2>
+        <p>If future architectural updates introduce any changes to local storage handling or permissions, we will update the "Last Updated" date at the top of this page prior to release.</p>
+
+        <h2>10. Contact Information</h2>
+        <p>For privacy questions, enterprise Workspace inquiries, or technical support, contact the architect directly at: <a href="mailto:cepeshrc@gmail.com">cepeshrc@gmail.com</a>.</p>
+
+        <footer class="cprc-policy-footer">
+            &copy; 2026 - Present Vadym Trebushnyi (CepeshRC). All Rights Reserved Worldwide.
+        </footer>
+    </main>
+
 </body>
 </html>
